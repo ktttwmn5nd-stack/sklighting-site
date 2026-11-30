@@ -1259,7 +1259,7 @@ h2{font-size:clamp(28px,3.4vw,44px);line-height:1.28;font-weight:800;letter-spac
 .modal__close:hover{background:rgba(255,255,255,.24)}
 
 /* scroll section offset */
-section[id]{scroll-margin-top:calc(var(--hd-h) - 24px)}
+section[id],#download{scroll-margin-top:calc(var(--hd-h) - 24px)}
 
 /* ---------- reveal animation ---------- */
 [data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
