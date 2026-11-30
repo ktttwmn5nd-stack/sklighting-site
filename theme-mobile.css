@@ -1,0 +1,165 @@
+/* =========================================================================
+   세광산업조명 — 낮/밤 스위치 · 히어로 비교 슬라이더 (index.html 모바일)
+   ========================================================================= */
+
+/* ---------------------------- 헤더 DAY/NIGHT 스위치 ---------------------------- */
+.dmsw{
+  display:inline-flex;align-items:center;gap:2px;flex:none;
+  height:34px;padding:3px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.07);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  transition:background .4s var(--ease),border-color .4s var(--ease);
+}
+.dmsw__b{
+  display:inline-flex;align-items:center;gap:4px;
+  height:26px;padding:0 9px;border-radius:999px;
+  font-size:8.5px;font-weight:800;letter-spacing:.12em;line-height:1;
+  color:rgba(255,255,255,.66);
+  transition:color .3s var(--ease),background .35s var(--ease),box-shadow .35s var(--ease);
+}
+.dmsw__b svg{width:12px;height:12px;flex:none;stroke-width:2}
+.dmsw__b.is-on{
+  color:#171008;
+  background:linear-gradient(120deg,var(--gold-100),var(--gold-300) 58%,var(--gold-500));
+  box-shadow:0 8px 18px -12px rgba(234,179,8,.9),inset 0 1px 0 rgba(255,255,255,.5);
+}
+.dmsw__b.is-on svg{stroke:#171008}
+
+/* ---------------------------- 히어로 비교 슬라이더 ---------------------------- */
+.hcmp{
+  position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;
+  background:#04080F;--pos:50%;
+}
+.hcmp__layer{position:absolute;inset:0;overflow:hidden}
+.hcmp__layer picture{display:block;width:100%;height:100%}
+.hcmp__layer img{width:100%;height:100%;object-fit:cover;display:block;transform-origin:56% 50%}
+.hcmp__layer--night{clip-path:inset(0 0 0 var(--pos))}
+.hcmp__layer--day{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.hcmp__layer--night::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(160deg,rgba(28,52,96,.32),rgba(10,18,34,.22) 46%,rgba(6,10,20,.4));
+  mix-blend-mode:multiply;
+}
+.hcmp__scrim{position:absolute;inset:0;z-index:2;pointer-events:none;transition:background .6s var(--ease);
+  background:
+    linear-gradient(180deg,rgba(4,6,12,.58) 0%,rgba(4,6,12,.10) 26%,rgba(4,6,12,.22) 58%,rgba(4,6,12,.80) 96%),
+    linear-gradient(90deg,rgba(4,6,12,.55),rgba(4,6,12,.10) 70%,rgba(4,6,12,.25));
+}
+.hcmp__edge{position:absolute;left:0;right:0;top:0;height:calc(var(--hd-h) + 30px);z-index:2;pointer-events:none;
+  background:linear-gradient(180deg,rgba(4,6,12,.6),rgba(4,6,12,0));transition:background .6s var(--ease)}
+.hcmp__badge{
+  position:absolute;top:calc(var(--hd-h) + 10px);z-index:4;
+  display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;
+  font-size:8.5px;font-weight:800;letter-spacing:.2em;color:#fff;line-height:1;
+  background:rgba(6,10,18,.45);border:1px solid rgba(255,255,255,.22);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+}
+.hcmp__badge i{width:5px;height:5px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+.hcmp__badge span{font-size:8px;font-weight:600;letter-spacing:.04em;opacity:.7}
+.hcmp__badge--day{left:16px;color:#F7DFA9}
+.hcmp__badge--night{right:16px;color:#BBD4F5}
+.hcmp__rail{position:absolute;inset:0;z-index:5;pointer-events:none}
+.hcmp__handle{
+  position:absolute;top:0;bottom:0;left:var(--pos);width:60px;margin-left:-30px;
+  display:flex;align-items:center;justify-content:center;
+  pointer-events:auto;cursor:ew-resize;touch-action:none;background:none;border:0;padding:0;
+}
+.hcmp__handle::before{
+  content:"";position:absolute;top:0;bottom:0;left:50%;width:1.5px;margin-left:-.75px;
+  background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.55) 10%,rgba(255,255,255,.9) 50%,rgba(255,255,255,.55) 90%,rgba(255,255,255,0));
+  box-shadow:0 0 20px rgba(0,0,0,.45);
+}
+.hcmp__knob{
+  position:relative;display:flex;align-items:center;justify-content:center;gap:1px;
+  width:48px;height:48px;border-radius:50%;
+  background:rgba(8,12,20,.5);border:1px solid rgba(255,255,255,.6);
+  -webkit-backdrop-filter:blur(10px) saturate(150%);backdrop-filter:blur(10px) saturate(150%);
+  box-shadow:0 14px 30px -14px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.35);
+  transition:transform .3s var(--ease),background .3s,border-color .3s;
+}
+.hcmp__knob svg{width:13px;height:13px;stroke:#fff;stroke-width:2.2;fill:none}
+.hcmp.is-drag .hcmp__knob{transform:scale(.95);background:rgba(217,175,98,.34)}
+
+/* 히어로 안 DAY/NIGHT 퀵 버튼 */
+.hero__modes{display:flex;gap:12px;align-items:center;padding:6px 13px;border-radius:999px;background:rgba(6,10,18,.4);border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);width:max-content}
+.hero__mode{display:flex;align-items:center;gap:7px;font-size:9.5px;font-weight:800;letter-spacing:.12em;color:rgba(255,255,255,.5);padding:4px 0;transition:color .3s}
+.hero__mode i{display:block;width:16px;height:1px;background:rgba(255,255,255,.3);transition:width .4s,background .4s}
+.hero__mode.is-on{color:var(--gold-300)}
+.hero__mode.is-on i{width:30px;background:var(--gold-300)}
+
+/* ---------------- 낮 모드 ---------------- */
+body[data-theme="day"] .hcmp{background:#E9EFF7}
+body[data-theme="day"] .hcmp__scrim{
+  background:
+    linear-gradient(180deg,rgba(5,10,20,.46) 0%,rgba(5,10,20,.16) 22%,rgba(5,10,20,.34) 54%,rgba(5,10,20,.78) 96%),
+    linear-gradient(90deg,rgba(5,10,20,.34),rgba(5,10,20,.10) 70%,rgba(5,10,20,.22));
+}
+body[data-theme="day"] .hcmp__edge{background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,0))}
+body[data-theme="day"] .hcmp__badge{background:rgba(255,255,255,.76);border-color:rgba(15,23,42,.14);color:#8A5F1F}
+body[data-theme="day"] .hcmp__badge--night{color:#2D4A78}
+body[data-theme="day"] .hcmp__knob{background:rgba(255,255,255,.92);border-color:rgba(15,23,42,.2)}
+body[data-theme="day"] .hcmp__knob svg{stroke:#0F172A}
+body[data-theme="day"] .hcmp__handle::before{
+  background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.9) 12%,#fff 50%,rgba(255,255,255,.9) 88%,rgba(255,255,255,0));
+  box-shadow:0 0 16px rgba(15,23,42,.3);
+}
+
+body[data-theme="day"] .hero__hl{background:linear-gradient(100deg,#FCEFC8 0%,#F5C451 42%,#EAB308 100%);background-clip:text;-webkit-background-clip:text;color:transparent;text-shadow:0 0 46px rgba(234,179,8,.3)}
+body[data-theme="day"] .hero__chips b{color:#F5C451}
+body[data-theme="day"] .hero__mode{color:rgba(255,255,255,.55)}
+body[data-theme="day"] .hero__mode i{background:rgba(255,255,255,.3)}
+body[data-theme="day"] .hero__mode.is-on{color:#F5C451}
+body[data-theme="day"] .hero__mode.is-on i{background:#F5C451}
+body[data-theme="day"] .hero__fx{opacity:.2}
+body[data-theme="day"] .hero__glow{opacity:.35}
+
+/* 헤더 (모바일) */
+body[data-theme="day"] .hd{color:#0F172A}
+body[data-theme="day"] .hd::before{background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,0))}
+body[data-theme="day"] .hd.is-stuck{color:#0F172A;background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(248,251,254,.9));border-bottom-color:rgba(15,23,42,.1);box-shadow:0 16px 40px -34px rgba(15,23,42,.5)}
+body[data-theme="day"] .brand__txt strong{color:#0F172A}
+body[data-theme="day"] .brand__txt span{color:rgba(15,23,42,.55)}
+body[data-theme="day"] .nav a{color:rgba(15,23,42,.78)}
+body[data-theme="day"] .nav a:hover{color:#0B1524;background:rgba(15,23,42,.06)}
+body[data-theme="day"] .nav.is-open{background-color:#fff;background-image:none;border-bottom-color:rgba(15,23,42,.1)}
+body[data-theme="day"] .nav.is-open a{color:#33415A}
+body[data-theme="day"] .nav.is-open a:hover{background:rgba(15,23,42,.06);color:#0B1524}
+body[data-theme="day"] .nav.is-open a.is-active{background:rgba(169,118,43,.1);color:#8A5F1F}
+body[data-theme="day"] body.nav-open .hd{background-color:#fff}
+body[data-theme="day"] .hd__tel{color:#33415A}
+body[data-theme="day"] .burger{border-color:rgba(15,23,42,.22)}
+body[data-theme="day"] .burger span{background:#0F172A}
+body[data-theme="day"] .dmsw{border-color:rgba(15,23,42,.16);background:rgba(255,255,255,.7)}
+body[data-theme="day"] .dmsw__b{color:rgba(15,23,42,.6)}
+body[data-theme="day"] .dmsw__b.is-on{color:#171008}
+
+/* 헤더 폭 확보 */
+@media (max-width:560px){
+  .dmsw{height:32px;padding:2px}
+  .dmsw__b{height:26px;padding:0 7px;gap:3px;font-size:8px;letter-spacing:.06em}
+  .dmsw__b svg{width:11px;height:11px}
+  .burger{width:38px;height:38px;padding:10px 9px}
+  .hd__act{gap:8px}
+}
+@media (max-width:430px){
+  .brand__txt span{display:none}
+  .brand__txt strong{font-size:15px}
+  .hcmp__badge span{display:none}
+}
+body[data-theme="day"] .dmsw__b.is-on{background:linear-gradient(120deg,#F7E3B0,#EAB308 60%,#C9902F);color:#1A1004;box-shadow:0 8px 18px -12px rgba(180,130,20,.9),inset 0 1px 0 rgba(255,255,255,.6)}
+
+body[data-theme="day"] .hero__modes{background:rgba(255,255,255,.8);border-color:rgba(15,23,42,.12)}
+body[data-theme="day"] .brand__mark,
+body[data-theme="day"] .brand--ft .brand__mark{filter:brightness(0) saturate(0) opacity(.84)}
+
+body[data-theme="day"] .btn__play{background:linear-gradient(140deg,#F9E7BB,#EAB308 55%,#C9902F);color:#241703}
+body[data-theme="day"] .btn--primary{box-shadow:0 14px 28px -18px rgba(29,78,216,.75),inset 0 1px 0 rgba(255,255,255,.3)}
+
+/* 히어로 하단 지표는 어두운 유리 바 위 흰 글씨 유지 */
+body[data-theme="day"] .hero__foot{border-top-color:rgba(255,255,255,.13);background:linear-gradient(180deg,rgba(6,10,19,0),rgba(6,10,19,.66))}
+body[data-theme="day"] .metrics li{border-left-color:rgba(255,255,255,.1)}
+body[data-theme="day"] .metrics li:nth-child(odd){border-left-color:rgba(255,255,255,.1)}
+body[data-theme="day"] .metrics__n{color:#fff}
+body[data-theme="day"] .metrics__n small{color:#F5C451}
+body[data-theme="day"] .metrics__k{color:#95A6C0}

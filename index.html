@@ -20,6 +20,8 @@
 <link rel="stylesheet" href="v2-styles.css?v=3">
 <link rel="stylesheet" href="v3-styles.css?v=7">
 <link rel="stylesheet" href="v4-styles.css?v=3">
+<link rel="stylesheet" href="theme-mobile.css?v=1">
+<link rel="stylesheet" href="theme-day-m.css?v=1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -43,6 +45,8 @@
 </script>
 </head>
 <body class="v2 v3">
+<script>/* 낮 모드 저장값을 첫 페인트 전에 적용 (깜빡임 방지) */(function(){try{if(localStorage.getItem('skl-theme')==='day'){document.documentElement.setAttribute('data-theme','day');document.body.setAttribute('data-theme','day');}}catch(e){}})();</script>
+
 <a class="skip-link" href="#main">본문 바로가기</a>
 <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}.hero__line>span{transform:none!important}.mox__i{opacity:1!important}</style></noscript>
 
@@ -79,6 +83,16 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.2 2.4 3.2 4.4 5.6 5.6l1.9-1.9c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V19c0 .6-.4 1-1 1C10.5 20 4 13.5 4 5.4c0-.6.4-1 1-1h3.1c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1l-1.9 1.9Z"/></svg>
         <span>031-683-8700</span>
       </a>
+      <div class="dmsw" role="group" aria-label="화면 낮·밤 모드">
+        <button class="dmsw__b" type="button" data-theme-set="day" aria-pressed="false" aria-label="낮 모드로 보기">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.4M12 19.2v2.4M2.4 12h2.4M19.2 12h2.4M5.2 5.2l1.7 1.7M17.1 17.1l1.7 1.7M18.8 5.2l-1.7 1.7M6.9 17.1l-1.7 1.7"/></svg>
+          <span>DAY</span>
+        </button>
+        <button class="dmsw__b is-on" type="button" data-theme-set="night" aria-pressed="true" aria-label="밤 모드로 보기">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.7 8.7 0 1 0 11 11Z"/></svg>
+          <span>NIGHT</span>
+        </button>
+      </div>
       <a class="btn btn--primary btn--sm" href="#contact">견적문의</a>
       <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
         <span></span><span></span><span></span>
@@ -91,14 +105,24 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="home">
-  <div class="hero__stage" data-parallax data-speed="-0.08" aria-hidden="true">
-    <figure class="hero__slide is-on"><img src="assets/facility/factory-panorama.jpg" alt="" width="2400" height="916"></figure>
-    <figure class="hero__slide"><img src="assets/facility/factory-aerial.jpg" alt="" width="1800" height="813"></figure>
-    <figure class="hero__slide"><img src="assets/facility/building-1.jpg" alt="" width="1024" height="670"></figure>
+  <div class="hcmp" id="hcmp" data-pos="50" role="img" aria-label="낮의 교량과 밤에 점등된 가로등을 비교하는 첫 화면">
+    <div class="hcmp__layer hcmp__layer--night"><picture><source media="(max-width:700px)" srcset="assets/hero-night-m.jpg"><img src="assets/hero-night.jpg" alt="밤에 LED 가로등이 켜진 교량과 도로" width="1672" height="941" fetchpriority="high"></picture></div>
+    <div class="hcmp__layer hcmp__layer--day"><picture><source media="(max-width:700px)" srcset="assets/hero-day-m.jpg"><img src="assets/hero-day.jpg" alt="낮의 교량과 가로등주" width="1672" height="941"></picture></div>
+    <span class="hcmp__scrim" aria-hidden="true"></span>
+    <span class="hcmp__edge" aria-hidden="true"></span>
+    <span class="hcmp__badge hcmp__badge--day" aria-hidden="true"><i></i>DAY<span>낮</span></span>
+    <span class="hcmp__badge hcmp__badge--night" aria-hidden="true"><i></i>NIGHT<span>밤</span></span>
+    <div class="hcmp__rail">
+      <div class="hcmp__handle" role="slider" tabindex="0" aria-controls="hcmp" aria-label="낮과 밤 비교 슬라이더" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="낮 50% · 밤 50%">
+        <span class="hcmp__knob" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M14.5 6 9 12l5.5 6"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M9.5 6 15 12l-5.5 6"/></svg>
+        </span>
+      </div>
+    </div>
   </div>
   <canvas class="hero__fx" id="heroFx" aria-hidden="true"></canvas>
   <div class="hero__glow" id="heroGlow" aria-hidden="true"></div>
-  <div class="hero__scrim" aria-hidden="true"></div>
   <div class="hero__grain" aria-hidden="true"></div>
 
   <div class="wrap hero__inner">
@@ -142,10 +166,9 @@
           경기도 평택시 청북읍 어소길 109-37
         </p>
       </div>
-      <div class="hero__ticks" id="heroTicks" aria-label="배경 장면 선택">
-        <button class="hero__tick is-on" type="button" data-slide="0" aria-label="1. 평택 직영공장 전경"><i></i><span>01</span></button>
-        <button class="hero__tick" type="button" data-slide="1" aria-label="2. 공장 부지 항공뷰"><i></i><span>02</span></button>
-        <button class="hero__tick" type="button" data-slide="2" aria-label="3. 생산 1동"><i></i><span>03</span></button>
+      <div class="hero__modes" role="group" aria-label="화면 낮·밤 전환">
+        <button class="hero__mode" type="button" data-theme-set="day" aria-pressed="false"><i aria-hidden="true"></i><span>DAY 낮</span></button>
+        <button class="hero__mode is-on" type="button" data-theme-set="night" aria-pressed="true"><i aria-hidden="true"></i><span>NIGHT 밤</span></button>
       </div>
     </aside>
   </div>
@@ -730,7 +753,7 @@
         </div>
       </div>
       <figure class="loc__map" data-reveal data-delay="1">
-        <img src="assets/location-schematic-dark.png" alt="세광산업조명 약도 — 서해안고속도로 청북IC 인근" loading="lazy">
+        <img src="assets/location-schematic-dark.png" data-day-src="assets/location-schematic.png" alt="세광산업조명 약도 — 서해안고속도로 청북IC 인근" loading="lazy">
         <figcaption>서해안고속도로 · 경부고속도로 연결</figcaption>
       </figure>
     </div>
@@ -902,5 +925,6 @@
 </div>
 
 <script src="v3.js?v=6"></script>
+<script src="theme.js?v=1" defer></script>
 </body>
 </html>
