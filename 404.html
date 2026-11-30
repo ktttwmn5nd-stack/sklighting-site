@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>(주)세광산업조명 | 페이지 이동 중...</title>
+<meta name="robots" content="noindex, follow">
+<script>
+(function () {
+  var path = (window.location.pathname || '').toLowerCase();
+  var search = (window.location.search || '').toLowerCase();
+  var target = '/';
+
+  if (search.indexOf('sub01') !== -1 || path.indexOf('company') !== -1 || path.indexOf('about') !== -1 || path.indexOf('intro') !== -1) {
+    target = '/#about';
+  } else if (search.indexOf('sub02') !== -1 || path.indexOf('tech') !== -1 || path.indexOf('cert') !== -1) {
+    target = '/#cert';
+  } else if (search.indexOf('sub03') !== -1 || path.indexOf('product') !== -1 || path.indexOf('business') !== -1 || path.indexOf('pole') !== -1) {
+    target = '/#business';
+  } else if (search.indexOf('sub05') !== -1 || path.indexOf('case') !== -1 || path.indexOf('install') !== -1 || path.indexOf('data') !== -1) {
+    target = '/#case';
+  } else if (search.indexOf('sub04') !== -1 || search.indexOf('sub06') !== -1 || path.indexOf('customer') !== -1 || path.indexOf('notice') !== -1 || path.indexOf('contact') !== -1 || path.indexOf('qna') !== -1) {
+    target = '/#contact';
+  }
+
+  window.location.replace(target);
+})();
+</script>
+<noscript>
+  <meta http-equiv="refresh" content="0; url=/">
+</noscript>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Pretendard", sans-serif; background: #070D1A; color: #F1F5F9; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; text-align: center; padding: 24px; }
+  a { color: #38BDF8; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+  <div>
+    <p>(주)세광산업조명 새 홈페이지로 이동하고 있습니다.</p>
+    <p><a href="/">바로 이동하기</a></p>
+  </div>
+</body>
+</html>

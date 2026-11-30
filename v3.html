@@ -3,25 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>
-/* PC(1024px 이상)에서는 풀스크린 버전(full.html)으로 바로 전환 — 모바일은 이 화면 유지 */
-(function(){try{var w=document.documentElement.clientWidth||window.innerWidth;if(w>=1024&&location.search.indexOf("mode=mobile")<0){location.replace("./full.html"+location.search+location.hash);}}catch(e){}})();
-</script>
-<title>(주)세광산업조명 | 39년 산업조명 제조 전문기업 · 설계·제조·품질검사·납품 일괄</title>
-<meta name="description" content="1987년 설립. 경기도 평택 7,550평 직영공장에서 가로등주·신호등주·조명타워와 LED 등기구를 직접 설계·제조·품질검사·납품하는 산업조명 제조 전문기업 (주)세광산업조명. 조달청 혁신제품(2026-054), 고효율에너지기자재, KS·K마크·직접생산 인증.">
-<meta name="keywords" content="세광산업조명, 산업조명 제조기업, LED 조명 제조, 가로등주 제조, 조명타워, 신호등주, 수배전반, 혁신제품, 조달청, 고효율에너지기자재, 평택 조명공장">
+<title>(주)세광산업조명 | 39년 산업조명 제조 전문기업 · 설계·제조·품질검사·시공 일괄</title>
+<meta name="description" content="1987년 설립. 경기도 평택 7,550평 직영공장에서 가로등주·신호등주·조명타워와 LED 등기구를 직접 설계·제조·품질검사·시공하는 산업조명 제조 전문기업 (주)세광산업조명. 조달청 혁신제품(2026-054), 고효율에너지기자재 9건, KS·K마크·직접생산 인증.">
+<meta name="keywords" content="세광산업조명, 산업조명 제조기업, LED 조명 제조, 가로등주 제조, 조명타워, 신호등주, 수배전반, LED 바닥형 보행신호등, 혁신제품, 조달청, 고효율에너지기자재, 평택 조명공장">
 <meta property="og:title" content="(주)세광산업조명 | 39년 산업조명 제조 전문기업">
-<meta property="og:description" content="설계·제조·품질검사·납품을 한 회사가. 평택 7,550평 직영공장, 생산설비 89종·검사설비 40종.">
+<meta property="og:description" content="설계·제조·품질검사·시공을 한 회사가. 평택 7,550평 직영공장, 생산설비 89종·검사설비 40종.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://ktttwmn5nd-stack.github.io/sklighting-site/assets/img/v3_signal.jpg">
+<meta property="og:image" content="https://ktttwmn5nd-stack.github.io/sklighting-site/assets/factory-hq/biz-road.jpg">
 <meta name="theme-color" content="#070D1A">
 <link rel="icon" href="assets/logo-mark.png" type="image/png">
 <link rel="preload" href="assets/fonts/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Pretendard-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/facility/factory-panorama.jpg">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="v2-styles.css">
-<link rel="stylesheet" href="v3-styles.css?v=14">
+<link rel="stylesheet" href="v3-styles.css?v=5">
+<link rel="stylesheet" href="v4-styles.css?v=1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,7 +37,7 @@
     "addressRegion": "경기도",
     "addressCountry": "KR"
   },
-  "description": "가로등주·신호등주·조명타워와 LED 등기구를 직접 설계·제조·품질검사·납품하는 산업조명 제조 전문기업"
+  "description": "가로등주·신호등주·조명타워와 LED 등기구를 직접 설계·제조·품질검사·시공하는 산업조명 제조 전문기업"
 }
 </script>
 </head>
@@ -63,11 +60,11 @@
     </a>
 
     <nav class="nav" id="nav" aria-label="주요 메뉴">
-      <a href="#business">사업영역</a>
-      <a href="#case">납품실적</a>
-      <a href="#factory">제조경쟁력</a>
-      <a href="#cert">인증·기술</a>
       <a href="#about">회사소개</a>
+      <a href="#factory">제조경쟁력</a>
+      <a href="#business">사업영역</a>
+      <a href="#cert">인증·기술</a>
+      <a href="#case">납품실적</a>
       <a href="#contact">견적문의</a>
       <a class="nav__shop" href="https://skldesign.cafe24.com" target="_blank" rel="noopener noreferrer">
         <span class="nav__shop-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.2 8h15.6l-1.2 11.1a1.7 1.7 0 0 1-1.7 1.5H7.1a1.7 1.7 0 0 1-1.7-1.5L4.2 8Z"/><path d="M8.7 8V6.5a3.3 3.3 0 0 1 6.6 0V8"/></svg></span>
@@ -77,10 +74,6 @@
     </nav>
 
     <div class="hd__act">
-      <a class="vswitch" href="v1.html" title="1안(공장 실사 중심) 시안으로 이동">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6 3 12l6 6M15 6l6 6-6 6"/></svg>
-        <span>1안 보기</span>
-      </a>
       <a class="hd__tel" href="tel:0316838700">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.2 2.4 3.2 4.4 5.6 5.6l1.9-1.9c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V19c0 .6-.4 1-1 1C10.5 20 4 13.5 4 5.4c0-.6.4-1 1-1h3.1c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1l-1.9 1.9Z"/></svg>
         <span>031-683-8700</span>
@@ -116,7 +109,7 @@
       </h1>
       <p class="hero__sub" data-reveal data-delay="3">
         가로등주·신호등주·조명타워부터 LED 등기구까지.<br>
-        평택 7,550평 직영공장에서 <strong>설계·제조·품질검사·납품</strong>을 한 회사가 끝까지 책임집니다.
+        평택 7,550평 직영공장에서 <strong>설계·생산·품질검사·시공</strong>을 한 회사가 끝까지 책임집니다.
       </p>
       <div class="hero__cta" data-reveal data-delay="4">
         <a class="btn btn--primary" href="#contact">견적·상담 문의
@@ -129,7 +122,7 @@
       </div>
       <ul class="hero__chips" data-reveal data-delay="5">
         <li>조달청 혁신제품 <b>2026-054</b></li>
-        <li>고효율에너지기자재</li>
+        <li>고효율에너지기자재 <b>9건</b></li>
         <li>KS · K마크 · <b>직접생산</b></li>
       </ul>
     </div>
@@ -160,7 +153,7 @@
     <div class="wrap">
       <ul class="metrics" id="heroMetrics">
         <li><p class="metrics__n"><b data-count="39">0</b><small>년</small></p><p class="metrics__k">SINCE 1987 · 제조 외길</p></li>
-        <li><p class="metrics__n"><b data-count="7550">0</b><small>평</small></p><p class="metrics__k">평택 직영공장 (부지 6,250평)</p></li>
+        <li><p class="metrics__n"><b data-count="7550">0</b><small>평</small></p><p class="metrics__k">평택 직영공장 <span class="hide-sm">(부지 6,250평)</span></p></li>
         <li><p class="metrics__n"><b data-count="89">0</b><small>종</small></p><p class="metrics__k">생산설비</p></li>
         <li><p class="metrics__n"><b data-count="40">0</b><small>종</small></p><p class="metrics__k">검사설비</p></li>
         <li><p class="metrics__n"><b data-count="100">0</b><small>+</small></p><p class="metrics__k">누적 납품처</p></li>
@@ -168,164 +161,209 @@
     </div>
   </div>
 
-  <a class="hero__scroll" href="#business" aria-label="아래로 스크롤">
+  <a class="hero__scroll" href="#factory" aria-label="아래로 스크롤">
     <span>SCROLL</span><i aria-hidden="true"></i>
   </a>
 </section>
 
 
-<!-- ============ BUSINESS SCOPE ============ -->
-<section class="sec sec--soft" id="business">
-  <span class="vghost" aria-hidden="true">02</span>
-  <div class="wrap">
-    <header class="sec__head">
-      <p class="eyebrow" data-reveal>BUSINESS SCOPE</p>
-      <h2 data-reveal data-delay="1">도로와 경기장, 도시의 밤과 실내까지<br class="pc"> 네 개의 사업 영역</h2>
-      <p class="sec__desc" data-reveal data-delay="2">
-        LED 가로등·보안등·공원등·터널등기구와 그 구조물을 하나로 묶은 도로·교통 인프라,
-        대형 경기장을 낮처럼 밝히는 스포츠 투광조명, 도시의 밤을 디자인하는 경관 조명,
-        공공청사·오피스·학교의 실내 LED 등기구까지. 네 영역 모두 설계·제조·납품을 직접 합니다.
-      </p>
-    </header>
+<!-- ============ 02 MANUFACTURING — DAY ============ -->
+<section class="day" id="factory">
+  <div class="day__stage" id="day">
+    <div class="mox" data-mox data-interval="7200" data-delay="0">
+      <figure class="mox__i is-on"><img src="assets/factory-hq/proc-design.jpg" alt="배광 시뮬레이션을 검토하는 기업부설연구소" width="1672" height="941"></figure>
+      <figure class="mox__i"><img src="assets/factory-hq/proc-production.jpg" alt="레이저 절단과 자동용접으로 등주를 만드는 스마트 생산라인" loading="lazy" width="1672" height="941"></figure>
+      <figure class="mox__i"><img src="assets/factory-hq/proc-quality.jpg" alt="배광시험과 재료시험을 진행하는 자체 품질시험실" loading="lazy" width="1672" height="941"></figure>
+    </div>
+    <div class="day__scrim" aria-hidden="true"></div>
+    <div class="wrap day__inner">
+      <p class="day__eyebrow" data-reveal>MANUFACTURING SYSTEM <span>· DAY</span></p>
+      <h2 class="day__t" data-reveal data-delay="1">설계부터 품질검사·시공까지,<br>한 회사 안에서 끝냅니다</h2>
+      <p class="day__d" data-reveal data-delay="2">기업부설연구소의 설계, 생산 1·2동의 제작, 자체 품질시험실의 검사, 현장 시공까지.<br class="pc"> 평택 7,550평 한 부지에서 빛의 처음과 끝을 함께 만듭니다.</p>
+      <ul class="day__meta" data-reveal data-delay="3">
+        <li><b>39</b><span>년 제조 외길</span></li>
+        <li><b>89</b><span>종 생산설비</span></li>
+        <li><b>40</b><span>종 검사설비</span></li>
+      </ul>
+    </div>
+    <span class="day__hint" aria-hidden="true">SCROLL</span>
+  </div>
 
-    <div class="vbiz vbiz--3">
-      <article class="vbiz__card vbiz__card--road" data-reveal data-tilt data-tilt-max="2" data-full="assets/img/v3_signal.jpg">
-        <div class="vbiz__bg">
-          <div class="mox" data-mox data-interval="7000" data-delay="0">
-            <figure class="mox__i is-on"><img src="assets/img/v3_signal.jpg" alt="현대적인 도심 대형 교차로의 통합 신호등주와 가로등 야경"></figure>
-            <figure class="mox__i"><img src="assets/img/v3_road_walk.jpg" alt="수변 보행로를 따라 이어지는 가로등주 조명" loading="lazy"></figure>
-            <figure class="mox__i"><img src="assets/img/v2_tunnel.jpg" alt="균일한 조도로 이어지는 고출력 터널등" loading="lazy"></figure>
-          </div>
-        </div>
-        <div class="vbiz__shade" aria-hidden="true"></div>
-        <div class="vbiz__glow" aria-hidden="true"></div>
-        <div class="vbiz__body vbiz__body--wide">
-          <div class="vbiz__top">
-            <span class="vbiz__no">01</span>
-            <span class="vbiz__ic" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M9.2 3 4.4 21M14.8 3l4.8 18M12 4.5v2.6M12 10.4v2.6M12 16.3v2.6"/></svg>
-            </span>
-          </div>
-          <div class="vbiz__cols">
-            <div class="vbiz__txt">
-              <p class="vbiz__kicker">LED ROAD · SECURITY · PARK · TUNNEL</p>
-              <h3>도로 · 교통 인프라 조명</h3>
-              <p>LED 가로등기구·보안등기구·공원등기구·터널등기구까지 조명기구를 직접 만들고, 그 조명을 세우는 가로등주·교통신호등주와 수배전반까지 함께 납품합니다. 도로 조건에 맞춘 배광 설계와 구조 검토도 한 회사가 맡습니다.</p>
-              <ul class="vbiz__tags">
-                <li>LED 가로등기구</li><li>LED 보안등기구</li><li>LED 공원등기구</li><li>LED 터널등기구</li><li>교통신호등주</li><li>가로등주·종합폴</li><li>수배전반</li><li>조명타워</li>
-              </ul>
-            </div>
-            <aside class="vbiz__incl" aria-label="도로·교통 인프라에 포함되는 LED 등기구와 구조물">
-              <p class="vbiz__incl-k">LED 등기구 · 구조물</p>
-              <ul>
-                <li><b>LED 가로등기구</b><span>도로 · 간선도로</span></li>
-                <li><b>LED 보안등기구</b><span>생활도로 · 골목길</span></li>
-                <li><b>LED 공원등기구</b><span>산책로 · 수변 · 공원</span></li>
-                <li><b>LED 터널등기구</b><span>터널 · 지하차도</span></li>
-                <li><b>가로등주 · 교통신호등주</b><span>철제 · 스테인리스 · 종합폴</span></li>
-                <li><b>수배전반 · 조명타워</b><span>전원 구성 · 고출력 투광</span></li>
-              </ul>
-            </aside>
-          </div>
-        </div>
-      </article>
+  <div class="day__body">
+    <div class="wrap">
+      <ol class="proc">
+        <li data-reveal>
+          <span class="proc__no">01</span>
+          <p class="proc__k">DESIGN · 설계</p>
+          <h3 class="proc__t">현장에 맞춰 설계합니다</h3>
+          <p class="proc__d">기업부설연구소가 도로 조건과 시방서에 맞춰 배광·구조·제작 도면을 직접 그립니다.</p>
+        </li>
+        <li data-reveal data-delay="1">
+          <span class="proc__no">02</span>
+          <p class="proc__k">PRODUCTION · 생산</p>
+          <h3 class="proc__t">89종 설비로 직접 만듭니다</h3>
+          <p class="proc__d">생산 1·2동과 자재물류동에서 등주·조명타워·LED 등기구를 절단부터 도장·조립까지 자체 생산합니다.</p>
+        </li>
+        <li data-reveal data-delay="2">
+          <span class="proc__no">03</span>
+          <p class="proc__k">QUALITY &amp; BUILD · 품질·시공</p>
+          <h3 class="proc__t">검사하고, 현장에 세웁니다</h3>
+          <p class="proc__d">자체 품질시험실 40종 설비로 배광·광도·재료를 확인하고, 전기공사업 등록 시공팀이 설치와 사후관리까지 맡습니다.</p>
+        </li>
+      </ol>
 
-      <article class="vbiz__card vbiz__card--sports" data-reveal data-delay="1" data-tilt data-tilt-max="3" data-full="assets/img/v3_sports_stadium.jpg">
-        <div class="vbiz__bg">
-          <div class="mox" data-mox data-interval="6000" data-delay="1400">
-            <figure class="mox__i is-on"><img src="assets/img/v2_sports_park.jpg" alt="종합스포츠타운 육상 트랙과 경기장 조명" loading="lazy"></figure>
-            <figure class="mox__i"><img src="assets/img/v3_sports_stadium.jpg" alt="조명타워로 환하게 밝힌 대형 축구장 스타디움 야경" loading="lazy"></figure>
-          </div>
-        </div>
-        <div class="vbiz__shade" aria-hidden="true"></div>
-        <div class="vbiz__glow" aria-hidden="true"></div>
-        <div class="vbiz__body">
-          <div class="vbiz__top">
-            <span class="vbiz__no">02</span>
-            <span class="vbiz__ic" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4"/><path d="M12 3.6v16.8M3.6 12h16.8M6.2 6.2c3.2 2.6 3.2 8.6 0 11.6M17.8 6.2c-3.2 2.6-3.2 8.6 0 11.6"/></svg>
-            </span>
-          </div>
-          <div class="vbiz__txt">
-            <p class="vbiz__kicker">STADIUM · FLOODLIGHT</p>
-            <h3>대형 스포츠 · 투광 조명</h3>
-            <p>대형 운동장과 경기장을 낮처럼 밝히는 고출력 스포츠 투광조명. 조명타워와 등기구를 함께 설계해 선수와 관중 모두 눈부심 없이 경기를 볼 수 있게 만듭니다.</p>
-            <ul class="vbiz__tags">
-              <li>종합운동장</li><li>축구·야구장</li><li>고출력 투광</li><li>조명타워</li>
-            </ul>
-          </div>
-        </div>
-      </article>
+      <div class="planthead">
+        <h3 class="subhead" data-reveal>공장 현황</h3>
+        <p class="planthead__d" data-reveal>생산 1·2동 · 자재·물류관리동 · 기업부설연구소 · 자체 품질시험실 — 한 부지에서 설계부터 출고까지.</p>
+      </div>
 
-      <article class="vbiz__card vbiz__card--land" data-reveal data-tilt data-tilt-max="3" data-full="assets/img/v2_landscape_rgb.jpg">
-        <div class="vbiz__bg">
-          <div class="mox" data-mox data-interval="6600" data-delay="2800">
-            <figure class="mox__i is-on"><img src="assets/img/v2_landscape_rgb.jpg" alt="화려한 RGB 컬러로 물든 교량과 수변 경관조명 야경" loading="lazy"></figure>
-            <figure class="mox__i"><img src="assets/img/v2_landscape_warm.jpg" alt="따뜻한 웜골드 빛으로 감싼 수변 공원과 아치 교량 야경" loading="lazy"></figure>
-            <figure class="mox__i"><img src="assets/img/v3_building.jpg" alt="웜골드 라인과 은은한 블루 라인이 흐르는 건축물 외벽 경관조명" loading="lazy"></figure>
-          </div>
-        </div>
-        <div class="vbiz__shade" aria-hidden="true"></div>
-        <div class="vbiz__glow" aria-hidden="true"></div>
-        <div class="vbiz__body">
-          <div class="vbiz__top">
-            <span class="vbiz__no">03</span>
-            <span class="vbiz__ic" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M19.2 4.8l-1.7 1.7M6.5 17.5l-1.7 1.7"/></svg>
-            </span>
-          </div>
-          <div class="vbiz__txt">
-            <p class="vbiz__kicker">LANDSCAPE · RGB &amp; WARM</p>
-            <h3>경관 조명</h3>
-            <p>화려한 RGB 연출과 따뜻한 웜골드 톤을 현장에 맞춰 함께 씁니다. 교량·수변·건축물 외벽과 공원·광장까지, 조명제어시스템으로 밤의 표정을 만듭니다.</p>
-            <ul class="vbiz__tags">
-              <li>교량·수변</li><li>건축물 외벽</li><li>공원·광장</li><li>조명제어</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <article class="vbiz__card vbiz__card--indoor" data-reveal data-delay="1" data-tilt data-tilt-max="3" data-full="assets/img/v3_indoor_panel.jpg">
-        <div class="vbiz__bg">
-          <div class="mox" data-mox data-interval="6800" data-delay="3400">
-            <figure class="mox__i is-on"><img src="assets/img/v3_indoor_panel.jpg" alt="LED 평판등과 라인조명으로 환하게 밝힌 공공청사 실내 공간" loading="lazy"></figure>
-            <figure class="mox__i"><img src="assets/img/v3_indoor_hall.jpg" alt="LED 다운라이트와 간접조명으로 연출한 실내 다목적 홀" loading="lazy"></figure>
-          </div>
-        </div>
-        <div class="vbiz__shade" aria-hidden="true"></div>
-        <div class="vbiz__glow" aria-hidden="true"></div>
-        <div class="vbiz__body">
-          <div class="vbiz__top">
-            <span class="vbiz__no">04</span>
-            <span class="vbiz__ic" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M3.6 5h16.8v2.6H3.6zM7 10.4v2.2M12 10.4v2.2M17 10.4v2.2M7 16.2v1.6M12 16.2v1.6M17 16.2v1.6"/></svg>
-            </span>
-          </div>
-          <div class="vbiz__txt">
-            <p class="vbiz__kicker">INDOOR · OFFICE &amp; PUBLIC</p>
-            <h3>실내등기구</h3>
-            <p>공공청사·오피스·학교·상업·복합시설까지 실내 공간의 LED 등기구. 평판등·라인조명·다운라이트·주차장등을 공간 용도와 천장 조건에 맞춰 구성해 납품합니다.</p>
-            <ul class="vbiz__tags">
-              <li>공공청사·오피스</li><li>학교·강당</li><li>상업·복합시설</li><li>주차장·지하</li><li>평판·라인조명</li><li>다운라이트</li>
-            </ul>
-          </div>
-        </div>
-      </article>
+      <ul class="nums" data-reveal>
+        <li><b>7,550<small>평</small></b><span>전체 면적</span></li>
+        <li><b>6,250<small>평</small></b><span>공장부지</span></li>
+        <li><b>1,300<small>평</small></b><span>제조시설</span></li>
+        <li><b>2<small>개동</small></b><span>생산동</span></li>
+        <li><b>89<small>종</small></b><span>제조설비</span></li>
+        <li><b>40<small>종</small></b><span>검사설비</span></li>
+      </ul>
     </div>
 
+    <div class="plantstrip" data-reveal>
+      <figure><img src="assets/factory-hq/line-pole.jpg" alt="스테인리스·철제 가로등주 생산" loading="lazy"><figcaption><b>가로등주 생산</b><span>스테인리스 · 철제 테이퍼 등주</span></figcaption></figure>
+      <figure><img src="assets/factory-hq/line-led.jpg" alt="LED 등기구 조립·검사" loading="lazy"><figcaption><b>LED 등기구</b><span>가로등 · 보안등 · 투광등</span></figcaption></figure>
+      <figure><img src="assets/factory-hq/line-signal.jpg" alt="교통신호등주 생산" loading="lazy"><figcaption><b>신호등주</b><span>교통신호등주 · 종합폴</span></figcaption></figure>
+      <figure><img src="assets/factory-hq/line-tower.jpg" alt="조명타워 제작" loading="lazy"><figcaption><b>조명타워</b><span>고출력 투광 하이마스트</span></figcaption></figure>
+      <figure><img src="assets/factory-hq/line-logistics.jpg" alt="자재·물류관리동" loading="lazy"><figcaption><b>물류관리</b><span>강관 · 부속 자재 관리</span></figcaption></figure>
+      <figure><img src="assets/img/v3_design_b.jpg" alt="기업부설연구소 설계" loading="lazy"><figcaption><b>기업부설연구소</b><span>배광 · 구조 도면 설계</span></figcaption></figure>
+    </div>
+
+    <div class="wrap">
+      <p class="foot-note" data-reveal>※ 공정·공장 이미지는 분위기를 전달하기 위한 연출 이미지입니다. 실제 시설과 생산 현장 사진은 <a class="link" href="assets/docs/sekwang-profile-2026-04.pdf" download>회사 지명원(PDF)</a>에서 확인하실 수 있습니다.</p>
+    </div>
   </div>
 </section>
 
-<!-- ============ 03 CASE ============ -->
+
+<!-- ============ 03 BUSINESS — NIGHT ============ -->
+<section class="cineflow" id="business">
+  <article class="cine" id="biz-road" data-chap="road">
+    <div class="cine__bg">
+      <div class="mox" data-mox data-interval="7600" data-delay="0">
+          <figure class="mox__i is-on"><img src="assets/factory-hq/biz-road.jpg" alt="고속도로 분기점을 잇는 가로등과 조명타워의 야경"></figure>
+          <figure class="mox__i"><img src="assets/img/v2_tunnel.jpg" alt="균일한 조도로 이어지는 고출력 LED 터널등 내부" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/factory-hq/biz-crosswalk.jpg" alt="교차로 횡단보도에 설치된 LED 바닥형 보행신호등 야간 점등" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/img/v3_signal.jpg" alt="도심 대형 교차로의 통합 교통신호등주와 가로등" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/factory-hq/biz-pole.jpg" alt="수변 도로에 세워진 스테인리스 가로등주와 LED 등기구" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/img/v3_mast.jpg" alt="고속도로 분기점을 비추는 초대형 하이마스트 조명타워" loading="lazy"></figure>
+        </div>
+      <span class="cine__scrim" aria-hidden="true"></span>
+    </div>
+    <div class="wrap cine__inner">
+      <p class="cine__k" data-reveal>01 — ROAD &amp; STRUCTURE</p>
+      <h2 class="cine__t" data-reveal data-delay="1">도로 · 교통 인프라<br><em>&amp; 지주·신호등주·수배전반</em></h2>
+      <p class="cine__d" data-reveal data-delay="2">가로등·터널등·교통신호등주부터 횡단보도 보행자 안전을 지키는 LED 바닥형 보행신호등까지. 그 빛을 세우는 스테인리스·철제 등주와 조명타워, 수배전반까지 한 회사가 설계하고 시공합니다.</p>
+      <p class="cine__list" data-reveal data-delay="3"><span class="cine__it">가로등·보안등</span><span class="cine__it">터널·지하차도</span><span class="cine__it">교통신호등주·종합폴</span><span class="cine__it">LED 바닥형 보행신호등</span><span class="cine__it">스테인리스·철제 등주</span><span class="cine__it">조명타워·수배전반</span></p>
+      <a class="cine__cta" href="#contact" data-reveal data-delay="4">이 영역 견적 문의 <span aria-hidden="true">→</span></a>
+    </div>
+  </article>
+
+  <article class="cine cine--sports" id="biz-sports" data-chap="sports">
+    <div class="cine__bg">
+      <div class="mox" data-mox data-interval="7200" data-delay="500">
+          <figure class="mox__i is-on"><img src="assets/factory-hq/biz-baseball.jpg" alt="조명타워로 환하게 밝힌 대형 야구장 야경"></figure>
+          <figure class="mox__i"><img src="assets/img/v3_sports_stadium.jpg" alt="고출력 투광조명으로 밝힌 축구장 스타디움" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/img/v2_sports_park.jpg" alt="종합스포츠타운 육상 트랙과 경기장 조명" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/factory-hq/biz-golf.jpg" alt="야간 골프장 페어웨이를 비추는 스포츠 투광조명" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/factory-hq/biz-tennis.jpg" alt="야외 테니스 코트를 밝히는 투광조명" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/factory-hq/biz-floodlight.jpg" alt="고출력 LED 스포츠 투광기와 조명타워 클로즈업" loading="lazy"></figure>
+        </div>
+      <span class="cine__scrim" aria-hidden="true"></span>
+    </div>
+    <div class="wrap cine__inner">
+      <p class="cine__k" data-reveal>02 — STADIUM &amp; FLOODLIGHT</p>
+      <h2 class="cine__t" data-reveal data-delay="1">대형 스포츠 조명</h2>
+      <p class="cine__d" data-reveal data-delay="2">종합운동장과 야구·축구 경기장, 골프장까지. 조명타워와 고출력 투광조명을 함께 설계해 선수와 관중 모두 눈부심 없이 경기를 즐기게 합니다.</p>
+      <p class="cine__list" data-reveal data-delay="3"><span class="cine__it">대형 종합운동장</span><span class="cine__it">야구·축구 경기장</span><span class="cine__it">골프장·야외체육시설</span><span class="cine__it">고출력 투광조명</span></p>
+      <a class="cine__cta" href="#contact" data-reveal data-delay="4">이 영역 견적 문의 <span aria-hidden="true">→</span></a>
+    </div>
+  </article>
+
+  <article class="cine cine--land" id="biz-land" data-chap="land">
+    <div class="cine__bg">
+      <div class="mox" data-mox data-interval="7800" data-delay="1200">
+          <figure class="mox__i is-on"><img src="assets/img/v2_landscape_rgb.jpg" alt="화려한 RGB 컬러로 물든 교량과 수변 경관조명"></figure>
+          <figure class="mox__i"><img src="assets/factory-hq/biz-media.jpg" alt="RGB 미디어파사드로 빛나는 대형 건축물" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/factory-hq/biz-palace.jpg" alt="따뜻한 3000K 조명으로 물든 전통 궁궐과 고목" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/factory-hq/biz-warmpath.jpg" alt="볼라드 조명으로 감싼 공원 산책로" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/img/v2_landscape_warm.jpg" alt="따뜻한 웜골드 빛으로 감싼 수변 공원과 아치 교량" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/factory-hq/biz-plaza.jpg" alt="RGB 분수와 웜톤 건축조명이 어우러진 도심 광장" loading="lazy"></figure>
+        </div>
+      <span class="cine__scrim" aria-hidden="true"></span>
+    </div>
+    <div class="wrap cine__inner">
+      <p class="cine__k" data-reveal>03 — LANDSCAPE</p>
+      <h2 class="cine__t" data-reveal data-delay="1">경관 조명</h2>
+      <p class="cine__d" data-reveal data-delay="2">화려한 RGB 컬러와 따뜻한 3000K 불빛을 현장에 맞춰 함께 씁니다. 랜드마크 교량과 미디어파사드, 공원·수변 산책로까지 조명제어시스템으로 밤의 표정을 만듭니다.</p>
+      <p class="cine__mood" data-reveal data-delay="3"><span class="cine__chip cine__chip--rgb"><i></i>RGB 컬러 연출</span><span class="cine__chip cine__chip--warm"><i></i>따뜻한 3000K</span></p>
+      <p class="cine__list" data-reveal data-delay="3"><span class="cine__it">랜드마크·교량 RGB</span><span class="cine__it">건축·미디어파사드</span><span class="cine__it">공원·산책로 감성조명</span><span class="cine__it">조명제어시스템</span></p>
+      <a class="cine__cta" href="#contact" data-reveal data-delay="4">이 영역 견적 문의 <span aria-hidden="true">→</span></a>
+    </div>
+  </article>
+
+  <div class="biztail">
+    <div class="wrap">
+      <div class="shopband" data-reveal>
+        <div class="shopband__head">
+          <span class="shopband__ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4.2 8h15.6l-1.2 11.1a1.7 1.7 0 0 1-1.7 1.5H7.1a1.7 1.7 0 0 1-1.7-1.5L4.2 8Z"/><path d="M8.7 8V6.5a3.3 3.3 0 0 1 6.6 0V8"/><path d="M9.4 12.2h5.2"/></svg>
+          </span>
+          <div class="shopband__txt">
+            <p class="shopband__kicker">ONLINE SHOP</p>
+            <h3>직영 온라인 쇼핑몰 운영</h3>
+            <p class="shopband__desc">LED 가로등·보안등·경관조명부터 철제·스테인리스 가로등주, 투광기, 신호등주, 부속자재까지. 직영 쇼핑몰에서 제품 구성과 규격을 바로 확인하실 수 있습니다.</p>
+          </div>
+        </div>
+        <div class="shopband__act">
+          <a class="btn btn--shop" href="https://skldesign.cafe24.com" target="_blank" rel="noopener noreferrer">
+            직영 쇼핑몰 바로가기
+            <span class="visually-hidden">(새 창에서 열림)</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 4.4H20v6.4M19.6 4.8l-8 8M17.6 13.6v4.6a1.6 1.6 0 0 1-1.6 1.6H5.8a1.6 1.6 0 0 1-1.6-1.6V8a1.6 1.6 0 0 1 1.6-1.6h4.6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="dlband" id="download" data-reveal>
+        <div class="dlband__txt">
+          <p class="dlband__kicker">DOCUMENT</p>
+          <h3>2026 회사 지명원 · 관급 카탈로그</h3>
+          <p>회사 현황과 인·허가, 납품실적은 지명원에, 모델별 도면과 사양은 관급 카탈로그에 정리되어 있습니다.</p>
+        </div>
+        <div class="dlband__btns">
+          <a class="btn btn--primary" href="assets/docs/sekwang-profile-2026-04.pdf" download>
+            회사 지명원 PDF
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+          </a>
+          <a class="btn btn--line" href="assets/docs/sekwang-public-catalog-2026.pdf" download>
+            관급 카탈로그 PDF
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
+          </a>
+        </div>
+      </div>
+      <p class="foot-note" data-reveal>※ 지명원 24페이지 · 관급 카탈로그 104페이지 (2026년 기준)</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ CASE ============ -->
 <section class="sec sec--soft" id="case">
-  <span class="vghost" aria-hidden="true">03</span>
+  <span class="vghost" aria-hidden="true">04</span>
   <div class="wrap">
     <header class="sec__head">
       <p class="eyebrow" data-reveal>PROJECT &amp; REFERENCE</p>
-      <h2 data-reveal data-delay="1">도로에서 경기장, 수변과 실내까지<br class="pc"> 현장에서 빛이 되는 순간</h2>
+      <h2 data-reveal data-delay="1">도로에서 경기장, 수변까지<br class="pc"> 현장에서 빛이 되는 순간</h2>
       <p class="sec__desc" data-reveal data-delay="2">
-        가로등주·신호등주·조명타워부터 LED 가로등·보안등·공원등·터널등기구, 스포츠·경관·실내 LED 등기구까지.
-        지자체 도로와 공공기관, 산업 플랜트에서 쌓아온 아홉 가지 현장과 조명기구입니다.
+        가로등주와 신호등주, 조명타워, 스포츠 투광, 교량과 건축물 경관조명까지.
+        지자체 도로와 공공기관, 산업 플랜트에서 쌓아온 여섯 가지 현장입니다.
       </p>
     </header>
 
@@ -333,7 +371,7 @@
       <article class="rgal__item" data-reveal data-full="assets/img/v3_steel_pole.jpg">
         <div class="mox" data-mox data-interval="5800" data-delay="0" data-dots>
           <figure class="mox__i is-on"><img src="assets/img/v3_steel_pole.jpg" alt="수변 보행로를 따라 이어지는 가로등주와 보행등 야경"></figure>
-          <figure class="mox__i"><img src="assets/img/v3_fac_logistics.jpg" alt="플러드라이트 아래 정렬된 자재와 출고를 기다리는 등주 — 물류·납품 야적장" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/img/v3_build_a.jpg" alt="야간 도로 현장에 크레인으로 가로등주를 세우는 시공 장면" loading="lazy"></figure>
         </div>
         <span class="rgal__no">01</span>
         <h3 class="rgal__t">가로등주</h3>
@@ -344,10 +382,11 @@
         <div class="mox" data-mox data-interval="6400" data-delay="900" data-dots>
           <figure class="mox__i is-on"><img src="assets/img/v3_signal.jpg" alt="도심 대형 교차로의 통합 교통신호등주와 도로조명 야경" loading="lazy"></figure>
           <figure class="mox__i"><img src="assets/img/v2_card_road.jpg" alt="차량과 보행자를 함께 밝히는 도로조명" loading="lazy"></figure>
+          <figure class="mox__i"><img src="assets/factory-hq/biz-crosswalk.jpg" alt="횡단보도 LED 바닥형 보행신호등 야간 점등" loading="lazy"></figure>
         </div>
         <span class="rgal__no">02</span>
         <h3 class="rgal__t">신호등주</h3>
-        <span class="gal__cap">교통신호등주 · 종합폴</span>
+        <span class="gal__cap">교통신호등주 · 종합폴 · 바닥형 보행신호등</span>
       </article>
 
       <article class="rgal__item" data-reveal data-delay="2" data-full="assets/img/v3_mast.jpg">
@@ -360,32 +399,12 @@
         <span class="gal__cap">고속도로 IC · 항만·광장 하이마스트</span>
       </article>
 
-      <article class="rgal__item" data-reveal data-delay="1" data-full="assets/img/v3_led_street.jpg">
-        <div class="mox" data-mox data-interval="5600" data-delay="600" data-dots>
-          <figure class="mox__i is-on"><img src="assets/img/v3_led_street.jpg" alt="간선도로를 밝히는 고효율 LED 가로등기구 헤드 클로즈업" loading="lazy"></figure>
-          <figure class="mox__i"><img src="assets/img/v3_led_alley.jpg" alt="주택가 생활도로를 밝히는 LED 보안등기구" loading="lazy"></figure>
-        </div>
-        <span class="rgal__no">04</span>
-        <h3 class="rgal__t">LED 가로등·보안등기구</h3>
-        <span class="gal__cap">간선·생활도로 · 고효율 LED 등기구</span>
-      </article>
-
-      <article class="rgal__item" data-reveal data-delay="2" data-full="assets/img/v3_led_park.jpg">
-        <div class="mox" data-mox data-interval="6000" data-delay="1400" data-dots>
-          <figure class="mox__i is-on"><img src="assets/img/v3_led_park.jpg" alt="공원 산책로를 밝히는 LED 공원등기구" loading="lazy"></figure>
-          <figure class="mox__i"><img src="assets/img/v2_tunnel.jpg" alt="균일한 조도로 이어지는 고효율 LED 터널등기구" loading="lazy"></figure>
-        </div>
-        <span class="rgal__no">05</span>
-        <h3 class="rgal__t">LED 공원등·터널등기구</h3>
-        <span class="gal__cap">공원·산책로 · 터널·지하차도</span>
-      </article>
-
-      <article class="rgal__item" data-reveal data-delay="0" data-full="assets/img/v3_sports_stadium.jpg">
+      <article class="rgal__item" data-reveal data-full="assets/img/v3_sports_stadium.jpg">
         <div class="mox" data-mox data-interval="6000" data-delay="2400" data-dots>
           <figure class="mox__i is-on"><img src="assets/img/v2_sports_park.jpg" alt="종합스포츠타운 육상 트랙과 경기장 조명" loading="lazy"></figure>
           <figure class="mox__i"><img src="assets/img/v3_sports_stadium.jpg" alt="조명타워로 환하게 밝힌 대형 축구장 스타디움" loading="lazy"></figure>
         </div>
-        <span class="rgal__no">06</span>
+        <span class="rgal__no">04</span>
         <h3 class="rgal__t">스포츠조명</h3>
         <span class="gal__cap">종합운동장 · 스포츠 투광</span>
       </article>
@@ -395,7 +414,7 @@
           <figure class="mox__i is-on"><img src="assets/img/v2_landscape_rgb.jpg" alt="RGB 컬러 연출로 물든 교량 경관조명 야경" loading="lazy"></figure>
           <figure class="mox__i"><img src="assets/img/v2_landscape_warm.jpg" alt="따뜻한 웜골드 톤으로 빛나는 수변 교량 경관조명" loading="lazy"></figure>
         </div>
-        <span class="rgal__no">07</span>
+        <span class="rgal__no">05</span>
         <h3 class="rgal__t">다리 경관조명</h3>
         <span class="gal__cap">교량 · 수변 · RGB &amp; 웜골드</span>
       </article>
@@ -405,19 +424,9 @@
           <figure class="mox__i is-on"><img src="assets/img/v3_building.jpg" alt="웜골드 라인과 블루 라인이 흐르는 공공건축물 외벽 경관조명" loading="lazy"></figure>
           <figure class="mox__i"><img src="assets/img/v3_building_b.jpg" alt="컬럼 업라이트와 루프 라인으로 연출한 시빅 랜드마크 경관조명" loading="lazy"></figure>
         </div>
-        <span class="rgal__no">08</span>
+        <span class="rgal__no">06</span>
         <h3 class="rgal__t">건물 경관조명</h3>
         <span class="gal__cap">공공·랜드마크 건축 외벽</span>
-      </article>
-
-      <article class="rgal__item" data-reveal data-delay="2" data-full="assets/img/v3_indoor_panel.jpg">
-        <div class="mox" data-mox data-interval="6800" data-delay="2600" data-dots>
-          <figure class="mox__i is-on"><img src="assets/img/v3_indoor_panel.jpg" alt="LED 평판등과 라인조명으로 환하게 밝힌 공공청사 실내" loading="lazy"></figure>
-          <figure class="mox__i"><img src="assets/img/v3_indoor_hall.jpg" alt="LED 다운라이트와 간접조명으로 연출한 실내 다목적 홀" loading="lazy"></figure>
-        </div>
-        <span class="rgal__no">09</span>
-        <h3 class="rgal__t">실내 LED 등기구</h3>
-        <span class="gal__cap">공공청사 · 오피스 · 학교 · 주차장</span>
       </article>
     </div>
 
@@ -469,174 +478,30 @@
 
 </section>
 
-<!-- ============ 04 MANUFACTURING ============ -->
-<section class="sec" id="factory">
-  <span class="vghost" aria-hidden="true">04</span>
-  <div class="wrap">
-    <header class="sec__head">
-      <p class="eyebrow" data-reveal>MANUFACTURING SYSTEM</p>
-      <h2 data-reveal data-delay="1">설계부터 품질검사·납품까지,<br class="pc"> 한&nbsp;회사 안에서 끝냅니다</h2>
-      <p class="sec__desc" data-reveal data-delay="2">
-        조명기구와 그 구조물을 함께 만드는 회사는 많지 않습니다.
-        세광산업조명은 기업부설연구소의 설계, 생산 1·2동의 제작,
-        자체 품질시험실의 검사, 현장 납품까지 한 라인에서 책임집니다.
-      </p>
-    </header>
-
-    <div class="showcase" id="showcase">
-      <div class="showcase__stage" data-reveal>
-        <figure class="showcase__frame is-on" data-frame="0">
-          <div class="mox" data-mox data-interval="3400" data-delay="500">
-            <figure class="mox__i is-on"><img src="assets/img/v3_design_a.jpg" alt="야간 설계실에서 도로조명 배광과 등주 구조를 검토하는 모습"></figure>
-            <figure class="mox__i"><img src="assets/img/v3_design_b.jpg" alt="가로등주 도면과 배광 곡선, 정밀 측정 도구" loading="lazy"></figure>
-          </div>
-          <span class="showcase__scan" aria-hidden="true"></span>
-          <figcaption>
-            <span class="showcase__no">01</span>
-            <p class="showcase__k">DESIGN · 연구소</p>
-            <h3 class="showcase__t">현장에 맞춰 설계합니다</h3>
-            <p class="showcase__c">기업부설연구소와 설계부가 배광·구조·도면을 직접 설계합니다. 도로 조건과 천장 높이, 시방서 요구까지 반영해 제작 도면을 만듭니다.</p>
-          </figcaption>
-        </figure>
-        <figure class="showcase__frame" data-frame="1">
-          <div class="mox" data-mox data-interval="3400" data-delay="2200">
-            <figure class="mox__i is-on"><img src="assets/img/v3_prod_a.jpg" alt="자동화 용접 라인에서 강관·지주를 제작하는 야간 생산동" loading="lazy"></figure>
-            <figure class="mox__i"><img src="assets/img/v3_prod_b.jpg" alt="절곡기로 테이퍼 가로등주를 성형하는 모습" loading="lazy"></figure>
-          </div>
-          <span class="showcase__scan" aria-hidden="true"></span>
-          <figcaption>
-            <span class="showcase__no">02</span>
-            <p class="showcase__k">PRODUCTION · 생산</p>
-            <h3 class="showcase__t">89종 설비로 직접 만듭니다</h3>
-            <p class="showcase__c">생산 1·2동과 자재물류동에서 절곡기·자동용접기 등 89종 설비로 스테인리스·철제 등주와 조명타워, LED 등기구를 자체 생산합니다.</p>
-          </figcaption>
-        </figure>
-        <figure class="showcase__frame" data-frame="2">
-          <div class="mox" data-mox data-interval="3400" data-delay="3600">
-            <figure class="mox__i is-on"><img src="assets/img/v3_quality_a.jpg" alt="배광·광도 정밀 검사실의 적분구 시험 설비" loading="lazy"></figure>
-            <figure class="mox__i"><img src="assets/img/v3_fac_logistics.jpg" alt="플러드라이트 아래 정렬된 자재와 출고를 기다리는 등주 — 물류·납품 야적장" loading="lazy"></figure>
-          </div>
-          <span class="showcase__scan" aria-hidden="true"></span>
-          <figcaption>
-            <span class="showcase__no">03</span>
-            <p class="showcase__k">QUALITY &amp; SUPPLY · 품질·납품</p>
-            <h3 class="showcase__t">검사하고, 현장에 납품합니다</h3>
-            <p class="showcase__c">자체 품질시험실에서 만능재료시험기 외 40종 검사설비로 전수 검사하고, 출고·물류와 현장 납품까지 한 회사가 책임집니다.</p>
-          </figcaption>
-        </figure>
-        <div class="showcase__timer" aria-hidden="true"><span id="showcaseBar"></span></div>
-      </div>
-
-      <ol class="steps" id="steps">
-        <li>
-          <button class="step is-on" type="button" data-step="0" aria-selected="true">
-            <span class="step__no">01</span>
-            <span class="step__body">
-              <span class="step__k">DESIGN · 설계</span>
-              <span class="step__t">현장에 맞춰 설계합니다</span>
-              <span class="step__d">기업부설연구소가 배광·구조·도면을 직접 설계합니다.</span>
-            </span>
-            <span class="step__ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
-          </button>
-        </li>
-        <li>
-          <button class="step" type="button" data-step="1" aria-selected="false">
-            <span class="step__no">02</span>
-            <span class="step__body">
-              <span class="step__k">PRODUCTION · 생산</span>
-              <span class="step__t">89종 설비로 직접 만듭니다</span>
-              <span class="step__d">생산 1·2동과 자재물류동에서 등주·타워·등기구를 자체 생산합니다.</span>
-            </span>
-            <span class="step__ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
-          </button>
-        </li>
-        <li>
-          <button class="step" type="button" data-step="2" aria-selected="false">
-            <span class="step__no">03</span>
-            <span class="step__body">
-              <span class="step__k">QUALITY &amp; SUPPLY · 품질·납품</span>
-              <span class="step__t">검사하고, 현장에 납품합니다</span>
-              <span class="step__d">자체 품질시험실 40종 설비의 전수 검사를 거쳐 출고·물류·현장 납품까지 책임집니다.</span>
-            </span>
-            <span class="step__ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
-          </button>
-        </li>
-      </ol>
-    </div>
-
-    <h3 class="subhead" data-reveal>공장 현황</h3>
-    <div class="stat-grid" data-reveal>
-      <div class="stat"><p class="stat__k">전체 면적</p><p class="stat__v">7,550<small>평</small></p></div>
-      <div class="stat"><p class="stat__k">공장부지</p><p class="stat__v">6,250<small>평</small></p></div>
-      <div class="stat"><p class="stat__k">제조시설</p><p class="stat__v">1,300<small>평</small></p></div>
-      <div class="stat"><p class="stat__k">생산동</p><p class="stat__v">2<small>개동</small></p></div>
-      <div class="stat"><p class="stat__k">제조설비</p><p class="stat__v">89<small>종</small></p></div>
-      <div class="stat"><p class="stat__k">검사설비</p><p class="stat__v">40<small>종</small></p></div>
-    </div>
-
-    <div class="fshot">
-      <div class="fshot__media" data-reveal>
-        <div class="mox" data-mox data-interval="6200" data-delay="900" data-dots>
-          <figure class="mox__i is-on"><img src="assets/img/v3_fac_line.jpg" alt="야간 생산동에 늘어선 스테인리스 가로등주" loading="lazy"></figure>
-          <figure class="mox__i"><img src="assets/img/v3_fac_ext.jpg" alt="푸른 새벽빛 아래 평택 직영공장 외관" loading="lazy"></figure>
-          <figure class="mox__i"><img src="assets/img/v3_fac_logistics.jpg" alt="플러드라이트 아래 자재·물류 야적장" loading="lazy"></figure>
-        </div>
-        <span class="fshot__badge">PYEONGTAEK · 7,550평</span>
-      </div>
-      <div class="fshot__side" data-reveal data-delay="1">
-        <p class="fshot__k">FACTORY</p>
-        <h3>생산 1·2동과 자재물류동,<br>한 부지에서 끝나는 제작</h3>
-        <p class="fshot__d">강관 절단·절곡에서 용접·도장·조립까지. 조명기구와 등주를 같은 부지에서 만들기 때문에 규격 변경과 납기 조정이 빠릅니다.</p>
-        <ul class="fshot__list">
-          <li><b>생산 1·2동</b><span>등주·조명타워·등기구 제작</span></li>
-          <li><b>자재·물류관리동</b><span>강관·부속 자재 관리</span></li>
-          <li><b>기업부설연구소</b><span>배광·구조 도면 설계</span></li>
-          <li><b>자체 품질시험실</b><span>검사설비 40종 운영</span></li>
-        </ul>
-      </div>
-    </div>
-    <p class="foot-note" data-reveal>※ 공정·공장 이미지는 분위기를 전달하기 위한 연출 이미지입니다. 실제 시설과 생산 현장 사진은 <a class="link" href="assets/docs/sekwang-profile-2026-04.pdf" download>회사 지명원(PDF)</a>에서 확인하실 수 있습니다.</p>
-  </div>
-</section>
-
 <!-- ============ PROCURE ============ -->
 <section class="procure">
+  <span class="vghost" aria-hidden="true">05</span>
   <div class="wrap procure__inner">
     <div class="procure__head">
       <p class="eyebrow eyebrow--light" data-reveal>PUBLIC PROCUREMENT</p>
-      <h2 data-reveal data-delay="1">혁신제품·우수제품으로<br>공공구매를 간편하게</h2>
+      <h2 data-reveal data-delay="1">혁신제품·우수제품으로 <br>공공구매를 간편하게</h2>
       <p class="procure__desc" data-reveal data-delay="2">
         <b>절연링을 이용한 간극 결합구조의 알루미늄형 감전예방 가로등주</b>가 2026년 조달청 혁신제품(2026-054)으로 지정되었습니다.<br>
         39년간 쌓아온 등주 제조 기술이 감전 위험을 구조로 줄인 제품으로 인정받은 결과입니다.
       </p>
-      <p class="procure__desc procure__desc--std" data-reveal data-delay="3">
-        혁신제품은 공공기관 <b>의무구매</b> 대상입니다. 중앙행정기관·지방자치단체·공공기관은 물품구매액의 1% 이상을
-        혁신제품으로 구매하는 목표(혁신구매목표제)가 부여되고, 구매실적은 기관평가에 반영됩니다.
-      </p>
-      <p class="procure__desc procure__desc--std" data-reveal data-delay="4">
-        <b>장애인표준사업장</b> 인증 기업(제2019-037호 · 한국장애인고용공단)으로서, 공공기관이 생산품을 우선구매하거나
-        수의계약으로 구매할 수 있습니다. 혁신제품(의무구매)과 장애인표준사업장(우선구매) 두 가지 근거로 구매를 진행하실 수 있습니다.
-      </p>
     </div>
     <ul class="procure__cards">
-      <li class="is-mandatory" data-reveal data-tilt data-tilt-max="4">
-        <em class="procure__tag">혁신제품 의무구매</em>
+      <li data-reveal data-tilt data-tilt-max="4">
         <h3>수의계약</h3>
-        <p>공공기관 혁신제품 의무구매 대상에 해당하며(물품구매액 1% 이상 구매목표·기관평가 반영), 지정기간 동안 국가·지방자치단체와 수의계약이 가능합니다.</p>
-        <span>조달사업에 관한 법률 제27조·시행령 제33조 · 국가계약법 시행령 제26조 · 지방계약법 시행령 제25조</span>
+        <p>혁신제품 지정기간 동안 국가·지방자치단체와 수의계약이 가능합니다.</p>
+        <span>국가계약법 시행령 제26조 · 지방계약법 시행령 제25조</span>
       </li>
-      <li class="is-priority" data-reveal data-delay="1" data-tilt data-tilt-max="4">
-        <em class="procure__tag">우선구매</em>
-        <h3>장애인표준사업장</h3>
-        <p>공공기관은 장애인표준사업장 생산품을 우선구매해야 하며, 금액 제한 없이 수의계약으로도 구매할 수 있습니다.</p>
-        <span>장애인고용촉진 및 직업재활법 제22조의4 · 국가계약법 시행령 제26조 제1항 제4호 마목 · 지방계약법 시행령 제25조 제1항 제7호의2 라목</span>
-      </li>
-      <li data-reveal data-delay="2" data-tilt data-tilt-max="4">
+      <li data-reveal data-delay="1" data-tilt data-tilt-max="4">
         <h3>구매면책</h3>
         <p>구매 책임자는 고의·중대한 과실이 입증되지 않는 한 손실에 대한 책임을 지지 않습니다.</p>
         <span>조달사업에 관한 법률</span>
       </li>
-      <li data-reveal data-delay="3" data-tilt data-tilt-max="4">
+      <li data-reveal data-delay="2" data-tilt data-tilt-max="4">
         <h3>지정기간 3년 · 최대 6년</h3>
         <p>최초 지정 3년 후 1차(1년)·2차(2년) 연장 신청이 가능합니다.</p>
         <span>혁신제품 지정 유효기간 2026.03.20 ~ 2029.03.19</span>
@@ -645,16 +510,16 @@
   </div>
 </section>
 
-<!-- ============ 05 CERT ============ -->
+<!-- ============ CERT ============ -->
 <section class="sec" id="cert">
-  <span class="vghost" aria-hidden="true">05</span>
+  <span class="vghost" aria-hidden="true">06</span>
   <div class="wrap">
     <header class="sec__head">
       <p class="eyebrow" data-reveal>CERTIFICATION &amp; TECHNOLOGY</p>
       <h2 data-reveal data-delay="1">인증으로 증명하는 제조 역량</h2>
       <p class="sec__desc" data-reveal data-delay="2">
-        혁신제품 지정과 KS·K마크, 고효율에너지기자재, 환경표지, 직접생산확인까지.
-        제품과 공장, 품질·납품 역량을 함께 인정받았습니다.
+        혁신제품 지정과 KS·K마크, 고효율에너지기자재 9건, 환경표지, 직접생산확인까지.
+        제품과 공장, 시공 능력을 함께 인정받았습니다.
       </p>
     </header>
 
@@ -671,8 +536,8 @@
         <div class="ccard__media"><img src="assets/cert/eff_dc200.png" alt="고효율에너지기자재 인증서" loading="lazy"><span class="ccard__zoom" aria-hidden="true">＋</span></div>
         <div class="ccard__body">
           <h3>고효율에너지기자재</h3>
-          <p class="ccard__no">한국에너지공단</p>
-          <p class="ccard__meta">공장등·가로등 · 최대 광효율 147.6 lm/W</p>
+          <p class="ccard__no">한국에너지공단 · 9건</p>
+          <p class="ccard__meta">공장등·가로등 등 9개 모델 · 최대 광효율 147.6 lm/W</p>
         </div>
       </article>
       <article class="ccard" data-reveal data-delay="2" data-tilt data-tilt-max="5" data-full="assets/cert/env_17796.png">
@@ -687,7 +552,7 @@
         <div class="ccard__media"><img src="assets/cert/ks-16-0035.jpg" alt="KS 제품인증서 제16-0035호" loading="lazy"><span class="ccard__zoom" aria-hidden="true">＋</span></div>
         <div class="ccard__body">
           <h3>KS 제품인증</h3>
-          <p class="ccard__no">제16-0035호</p>
+          <p class="ccard__no">4개 품목</p>
           <p class="ccard__meta">LED 가로등·보안등 · 테이퍼 철제 가로등주 · LED 투광등 · LED 터널등</p>
         </div>
       </article>
@@ -695,6 +560,7 @@
         <div class="ccard__media"><img src="assets/cert/kmark.jpg" alt="K마크 성능인증서" loading="lazy"><span class="ccard__zoom" aria-hidden="true">＋</span></div>
         <div class="ccard__body">
           <h3>K마크 성능인증</h3>
+          <p class="ccard__no">5개 품목</p>
           <p class="ccard__meta">철재·스테인리스 가로등주 · LED 가로등·보안등 · 교통신호등주</p>
         </div>
       </article>
@@ -710,7 +576,7 @@
         <div class="ccard__media"><img src="assets/cert/direct-production.jpg" alt="직접생산확인증명서" loading="lazy"><span class="ccard__zoom" aria-hidden="true">＋</span></div>
         <div class="ccard__body">
           <h3>직접생산확인</h3>
-          <p class="ccard__no">중소벤처기업부</p>
+          <p class="ccard__no">중소벤처기업부 · 6개 품목</p>
           <p class="ccard__meta">옥외조명설비공사 · 옥내조명 및 설비 · 교통통제장비 · 금속기둥 외</p>
         </div>
       </article>
@@ -730,7 +596,7 @@
       <div class="techline__item" data-reveal data-delay="2"><b>Main-Biz</b><span>2024.05~2027.05</span></div>
       <div class="techline__item" data-reveal><b>산업디자인전문회사</b><span>제02866호</span></div>
       <div class="techline__item" data-reveal data-delay="1"><b>ISO 9001·14001</b><span>품질·환경경영</span></div>
-      <div class="techline__item" data-reveal data-delay="2"><b>G-PASS · 전기공사업</b><span>공공조달·납품 역량</span></div>
+      <div class="techline__item" data-reveal data-delay="2"><b>G-PASS · 전기공사업</b><span>공공조달·시공 역량</span></div>
       <div class="techline__item" data-reveal><b>기술개발제품</b><span>시범구매 선정 · 특허 보유</span></div>
     </div>
 
@@ -743,7 +609,7 @@
 
 <!-- ============ ABOUT ============ -->
 <section class="sec" id="about">
-  <span class="vghost" aria-hidden="true">06</span>
+  <span class="vghost" aria-hidden="true">07</span>
   <div class="wrap">
     <header class="sec__head sec__head--left">
       <p class="eyebrow" data-reveal>COMPANY</p>
@@ -795,7 +661,7 @@
         <span class="hist__year">2006 ~ 2010</span>
         <ul>
           <li>AL 터널등기구·터널등기구·고효율 2중 LED등기구 성능인증</li>
-          <li>스테인레스 가로등주 우수제품 인증 · 조달우수업체 표창</li>
+          <li>스테인리스 가로등주 우수제품 인증 · 조달우수업체 표창</li>
           <li>LED조명등 K마크 인증 · 조명조합 단체인증</li>
           <li>한양대학교 산학협력 · 전문건설업(금속구조물·창호) 등록 · 산업디자인 전문회사 등록</li>
         </ul>
@@ -840,7 +706,7 @@
 
 <!-- ============ LOCATION ============ -->
 <section class="sec sec--soft" id="location">
-  <span class="vghost" aria-hidden="true">07</span>
+  <span class="vghost" aria-hidden="true">08</span>
   <div class="wrap loc">
     <header class="sec__head sec__head--left">
       <p class="eyebrow" data-reveal>LOCATION</p>
@@ -913,11 +779,10 @@
           <span>문의 분야</span>
           <select name="scope" id="f-scope">
             <option value="">선택해 주세요</option>
-            <option>도로·교통 인프라 조명 (가로등·터널·신호등주)</option>
+            <option>도로·교통 인프라 조명 (가로등·터널·신호등주·바닥형 보행신호등)</option>
             <option>지주·수배전반·조명타워 제작</option>
             <option>대형 스포츠·투광 조명</option>
             <option>경관 조명 (교량·건축·수변)</option>
-            <option>실내등기구 (공공청사·오피스·학교·상업시설)</option>
             <option>공공조달·혁신제품 구매</option>
             <option>기타</option>
           </select>
@@ -940,57 +805,8 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
       </button>
       <p class="cform__note" id="f-note" hidden></p>
-      <p class="cform__proto">※ 시안(프로토타입) 화면입니다. 실제 접수는 전화 또는 이메일로 부탁드립니다.</p>
+      <p class="cform__proto">※ 홈페이지 문의 폼은 접수 연결 준비 중입니다. 빠른 상담은 전화 031-683-8700 또는 이메일로 부탁드립니다.</p>
     </form>
-  </div>
-</section>
-
-<!-- ============ SHOP · DOCUMENT ============ -->
-<section class="sec" id="shopdoc">
-  <div class="wrap">
-    <header class="sec__head sec__head--left">
-      <p class="eyebrow" data-reveal>ONLINE SHOP · DOCUMENT</p>
-      <h2 data-reveal data-delay="1">직영 쇼핑몰과 회사 자료</h2>
-      <p class="sec__desc" data-reveal data-delay="2">규격과 구성을 바로 확인하는 직영 쇼핑몰, 회사 현황과 모델별 사양을 담은 지명원·관급 카다로그입니다.</p>
-    </header>
-<div class="shopband" data-reveal>
-      <div class="shopband__head">
-        <span class="shopband__ic" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M4.2 8h15.6l-1.2 11.1a1.7 1.7 0 0 1-1.7 1.5H7.1a1.7 1.7 0 0 1-1.7-1.5L4.2 8Z"/><path d="M8.7 8V6.5a3.3 3.3 0 0 1 6.6 0V8"/><path d="M9.4 12.2h5.2"/></svg>
-        </span>
-        <div class="shopband__txt">
-          <p class="shopband__kicker">ONLINE SHOP</p>
-          <h3>직영 온라인 쇼핑몰 운영</h3>
-          <p class="shopband__desc">LED 가로등·보안등·경관조명부터 철제·스텐 가로등주, 투광기, 신호등주, 부속자재까지. 직영 쇼핑몰에서 제품 구성과 규격을 바로 확인하실 수 있습니다.</p>
-        </div>
-      </div>
-      <div class="shopband__act">
-        <a class="btn btn--shop" href="https://skldesign.cafe24.com" target="_blank" rel="noopener noreferrer">
-          직영 쇼핑몰 바로가기
-          <span class="visually-hidden">(새 창에서 열림)</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 4.4H20v6.4M19.6 4.8l-8 8M17.6 13.6v4.6a1.6 1.6 0 0 1-1.6 1.6H5.8a1.6 1.6 0 0 1-1.6-1.6V8a1.6 1.6 0 0 1 1.6-1.6h4.6"/></svg>
-        </a>
-      </div>
-    </div>
-
-    <div class="dlband" id="download" data-reveal>
-      <div class="dlband__txt">
-        <p class="dlband__kicker">DOCUMENT</p>
-        <h3>2026 회사 지명원 · 관급 카다로그</h3>
-        <p>회사 현황과 인·허가, 납품실적은 지명원에, 모델별 도면과 사양은 관급 카다로그에 정리되어 있습니다.</p>
-      </div>
-      <div class="dlband__btns">
-        <a class="btn btn--primary" href="assets/docs/sekwang-profile-2026-04.pdf" download>
-          회사 지명원 PDF
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
-        </a>
-        <a class="btn btn--line" href="assets/docs/sekwang-public-catalog-2026.pdf" download>
-          관급 카다로그 PDF
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>
-        </a>
-      </div>
-    </div>
-    <p class="foot-note" data-reveal>※ 지명원 24페이지 · 관급 카다로그 104페이지 (2026년 기준)</p>
   </div>
 </section>
 
@@ -1007,7 +823,7 @@
           <span>SEKWANG INDUSTRIAL LIGHTING</span>
         </span>
       </div>
-      <p>등주와 LED 등기구를 직접 설계·제조·품질검사하는<br>산업조명 제조 전문기업입니다.</p>
+      <p>등주와 LED 등기구를 직접 설계·제조·시공하는<br>산업조명 제조 전문기업입니다.</p>
     </div>
     <div class="ft__cols">
       <div>
@@ -1030,11 +846,10 @@
       <div>
         <h3>바로가기</h3>
         <ul>
-          <li><a href="#business">사업영역</a></li>
-          <li><a href="#case">납품실적</a></li>
           <li><a href="#factory">제조경쟁력</a></li>
+          <li><a href="#business">사업영역</a></li>
           <li><a href="#cert">인증·기술</a></li>
-          <li><a href="#shopdoc">지명원·카다로그</a></li>
+          <li><a href="#download">자료실</a></li>
           <li><a href="#contact">견적문의</a></li>
           <li><a href="https://skldesign.cafe24.com" target="_blank" rel="noopener noreferrer">직영 쇼핑몰 <span aria-hidden="true">↗</span></a></li>
         </ul>
@@ -1044,11 +859,18 @@
   <div class="wrap ft__bar">
     <div>
       <p>Copyright © 2026 (주)세광산업조명 All Rights Reserved.</p>
-      <p class="vcompare"><b>통합안 v3</b> 공장 실사 히어로 + AI 제조 모션 · <a href="v1.html">1안 보기 →</a> · <a href="v2.html">2안 보기 →</a></p>
+      
     </div>
-    <p>Website renewal prototype · 통합안 (v3)</p>
+    
   </div>
 </footer>
+
+<nav class="chapnav" id="chapnav" aria-label="챕터 이동">
+  <a class="chapnav__i" href="#day" data-t="day"><span class="chapnav__t">DAY · 공장</span><span class="chapnav__b"></span></a>
+  <a class="chapnav__i" href="#biz-road" data-t="road"><span class="chapnav__t">ROAD · 도로</span><span class="chapnav__b"></span></a>
+  <a class="chapnav__i" href="#biz-sports" data-t="sports"><span class="chapnav__t">SPORTS · 스포츠</span><span class="chapnav__b"></span></a>
+  <a class="chapnav__i" href="#biz-land" data-t="land"><span class="chapnav__t">LANDSCAPE · 경관</span><span class="chapnav__b"></span></a>
+</nav>
 
 <button class="to-top" id="toTop" aria-label="페이지 맨 위로">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6"/></svg>
@@ -1077,6 +899,6 @@
   </div>
 </div>
 
-<script src="v3.js?v=4"></script>
+<script src="v3.js?v=6"></script>
 </body>
 </html>

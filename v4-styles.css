@@ -1,0 +1,361 @@
+/* =========================================================
+   v4 — 시네마틱 풀스크린 (Day → Night 챕터)
+   styles.css · v2-styles.css · v3-styles.css 뒤에 로드
+   ========================================================= */
+
+body.v3{--cine-pad:clamp(90px,11vh,140px);word-break:keep-all;overflow-wrap:break-word}
+body.v3 main{overflow:clip}
+
+/* ---------- 공통 타이포 ---------- */
+body.v3 .day__eyebrow,
+body.v3 .cine__k{
+  font-size:11px;font-weight:800;letter-spacing:.3em;color:var(--gold-300);
+  text-transform:none;margin:0;display:flex;align-items:center;gap:10px;
+}
+body.v3 .day__eyebrow::before,
+body.v3 .cine__k::before{
+  content:"";display:block;width:28px;height:1px;background:currentColor;opacity:.8;
+}
+body.v3 .day__eyebrow span{color:rgba(255,255,255,.5);font-weight:700;letter-spacing:.24em}
+
+/* =========================================================
+   02 DAY — 풀블리드 공정 스테이지
+   ========================================================= */
+body.v3 .day{position:relative}
+body.v3 .day__stage{
+  position:relative;display:flex;align-items:center;
+  min-height:100vh;min-height:100svh;overflow:hidden;background:var(--navy-950);
+}
+body.v3 .day__stage .mox__i img{
+  filter:saturate(.98) contrast(1.06) brightness(.86);
+}
+body.v3 .day__stage .mox{position:absolute;inset:0}
+body.v3 .day__scrim{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(4,8,16,.78) 0%,rgba(4,8,16,.12) 34%,rgba(4,8,16,.62) 74%,rgba(4,8,16,.95) 100%),
+    linear-gradient(90deg,rgba(4,8,16,.86) 0%,rgba(4,8,16,.42) 44%,rgba(4,8,16,0) 74%);
+}
+body.v3 .day__inner{
+  position:relative;z-index:2;width:100%;min-width:0;
+  padding-block:clamp(120px,16vh,180px) clamp(60px,8vh,90px);
+}
+body.v3 .day__t{
+  margin:22px 0 0;overflow-wrap:anywhere;font-size:clamp(30px,4.4vw,60px);line-height:1.2;letter-spacing:-.03em;
+  font-weight:800;color:#fff;max-width:16em;text-wrap:balance;
+}
+body.v3 .day__d{
+  margin:22px 0 0;font-size:clamp(14px,1.15vw,16.5px);line-height:1.85;color:rgba(230,240,250,.84);
+  max-width:52ch;font-weight:400;
+}
+body.v3 .day__meta{
+  margin:36px 0 0;padding:0;list-style:none;display:flex;gap:clamp(28px,4vw,64px);flex-wrap:wrap;
+}
+body.v3 .day__meta li{display:flex;flex-direction:column;gap:4px}
+body.v3 .day__meta b{font-size:clamp(22px,2.1vw,30px);font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1}
+body.v3 .day__meta span{font-size:11.5px;letter-spacing:.12em;color:rgba(226,236,248,.55)}
+body.v3 .day__hint{
+  position:absolute;right:40px;bottom:120px;z-index:3;
+  font-size:9.5px;letter-spacing:.4em;color:rgba(255,255,255,.55);
+  writing-mode:vertical-rl;
+}
+body.v3 .day__hint::after{content:"";display:block;width:1px;height:46px;margin:12px auto 0;background:linear-gradient(180deg,rgba(255,255,255,.6),transparent)}
+
+/* ---------- 공정 3단 ---------- */
+body.v3 .day__body{position:relative;background:var(--bg-2);padding:clamp(72px,8vw,110px) 0 0}
+body.v3 .proc{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,56px);
+  margin:0;padding:0;list-style:none;
+}
+body.v3 .proc li{
+  padding-top:24px;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-direction:column;gap:10px;position:relative;
+}
+body.v3 .proc li::before{
+  content:"";position:absolute;left:0;top:-1px;width:46px;height:1px;background:var(--gold);
+}
+body.v3 .proc__no{font-size:11px;font-weight:800;letter-spacing:.24em;color:var(--gold-300)}
+body.v3 .proc__k{font-size:10.5px;font-weight:700;letter-spacing:.2em;color:rgba(255,255,255,.42);margin:0}
+body.v3 .proc__t{font-size:clamp(17px,1.5vw,21px);font-weight:800;color:#fff;letter-spacing:-.02em;margin:2px 0 0;line-height:1.4}
+body.v3 .proc__d{font-size:13.5px;line-height:1.8;color:rgba(203,213,225,.72);margin:0;max-width:34ch}
+
+/* ---------- 공장 현황 ---------- */
+body.v3 .planthead{
+  margin-top:clamp(64px,7vw,96px);display:flex;align-items:baseline;justify-content:space-between;gap:24px;flex-wrap:wrap;
+}
+body.v3 .planthead .subhead{margin:0;flex:0 0 auto}
+body.v3 .planthead .subhead::after{display:none}
+body.v3 .planthead__d{font-size:12.5px;color:var(--muted);margin:0;letter-spacing:.01em}
+body.v3 .nums{
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;
+  margin:26px 0 0;padding:0;list-style:none;border-top:1px solid var(--line);
+}
+body.v3 .nums li{
+  padding:22px 18px 4px 0;display:flex;flex-direction:column;gap:6px;position:relative;
+}
+body.v3 .nums li+li{padding-left:18px;border-left:1px solid var(--line-2)}
+body.v3 .nums b{font-size:clamp(24px,2.5vw,34px);font-weight:800;color:#fff;letter-spacing:-.03em;line-height:1;display:flex;align-items:baseline;gap:3px}
+body.v3 .nums small{font-size:12px;font-weight:600;color:var(--gold-300);letter-spacing:0}
+body.v3 .nums span{font-size:11.5px;color:var(--muted);letter-spacing:.04em}
+
+/* ---------- 공장 필름스트립 (풀블리드) ---------- */
+body.v3 .plantstrip{
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;
+  margin-top:clamp(40px,4.5vw,60px);width:100%;background:#05090F;
+}
+body.v3 .plantstrip figure{
+  margin:0;position:relative;overflow:hidden;background:#05090F;
+}
+body.v3 .plantstrip img{
+  display:block;width:100%;height:clamp(200px,20vw,300px);object-fit:cover;
+  filter:saturate(.9) contrast(1.05) brightness(.82);transition:transform .9s var(--ease),filter .6s;
+}
+body.v3 .plantstrip figure:hover img{transform:scale(1.04);filter:saturate(1.02) contrast(1.06) brightness(.98)}
+body.v3 .plantstrip figcaption{
+  padding:14px 16px 20px;display:flex;flex-direction:column;gap:3px;
+  border-top:1px solid rgba(255,255,255,.08);
+}
+body.v3 .plantstrip b{font-size:13px;font-weight:800;color:#F1F6FF;letter-spacing:-.01em}
+body.v3 .plantstrip span{font-size:10.5px;color:rgba(148,163,184,.85);letter-spacing:.02em}
+body.v3 .day__body .foot-note{margin-top:26px;padding-bottom:clamp(60px,7vw,90px)}
+
+/* =========================================================
+   03 NIGHT — 시네마틱 챕터
+   ========================================================= */
+body.v3 .cineflow{position:relative;background:var(--navy-950)}
+body.v3 .cine{
+  position:relative;display:flex;align-items:center;
+  min-height:100vh;min-height:100svh;overflow:hidden;background:var(--navy-950);
+  isolation:isolate;
+}
+body.v3 .cine--sports,body.v3 .cine--land{min-height:92vh;min-height:92svh}
+body.v3 .cine__bg{position:absolute;inset:0;z-index:0}
+body.v3 .cine__bg .mox{position:absolute;inset:0}
+body.v3 .cine__bg .mox__i img{filter:saturate(1.02) contrast(1.05) brightness(.92)}
+body.v3 .cine__scrim{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(4,8,16,.62) 0%,rgba(4,8,16,.05) 30%,rgba(4,8,16,.55) 70%,rgba(4,8,16,.96) 100%),
+    linear-gradient(90deg,rgba(4,8,16,.88) 0%,rgba(4,8,16,.5) 40%,rgba(4,8,16,.05) 72%);
+}
+body.v3 .cine__inner{
+  position:relative;z-index:2;width:100%;min-width:0;
+  padding-block:clamp(120px,15vh,170px) clamp(60px,8vh,96px);
+}
+body.v3 .cine__t{
+  margin:20px 0 0;overflow-wrap:anywhere;font-size:clamp(32px,5vw,68px);line-height:1.14;letter-spacing:-.035em;
+  font-weight:800;color:#fff;max-width:15em;
+}
+body.v3 .cine__t em{
+  font-style:normal;display:block;color:var(--gold-300);
+  font-size:.62em;letter-spacing:-.02em;margin-top:.14em;
+}
+body.v3 .cine__d{
+  margin:24px 0 0;font-size:clamp(14px,1.15vw,16.5px);line-height:1.9;
+  color:rgba(230,240,250,.86);max-width:56ch;
+}
+body.v3 .cine__list{
+  margin:24px 0 0;font-size:12.5px;letter-spacing:.02em;color:rgba(226,236,248,.74);
+  max-width:62ch;line-height:1.9;
+  display:flex;flex-wrap:wrap;gap:7px 20px;
+}
+body.v3 .cine__it{
+  position:relative;padding-left:12px;white-space:nowrap;
+}
+body.v3 .cine__it::before{
+  content:"";position:absolute;left:0;top:.72em;width:3px;height:3px;border-radius:50%;
+  background:rgba(245,196,81,.75);
+}
+body.v3 .cine__cta{
+  display:inline-flex;align-items:center;gap:10px;margin-top:30px;
+  font-size:12.5px;font-weight:700;letter-spacing:.08em;color:#fff;
+  text-decoration:none;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,.35);
+  transition:color .4s,border-color .4s,gap .4s;
+}
+body.v3 .cine__cta span{font-size:14px;transition:transform .4s var(--ease)}
+body.v3 .cine__cta:hover{color:var(--gold-300);border-color:var(--gold-300);gap:16px}
+body.v3 .cine__mood{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}
+body.v3 .cine__chip{
+  display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:600;
+  color:#F1F6FF;letter-spacing:.04em;padding:6px 12px;border-radius:999px;
+  background:rgba(6,12,24,.5);border:1px solid rgba(255,255,255,.18);backdrop-filter:var(--glass-blur);
+}
+body.v3 .cine__chip i{display:block;width:8px;height:8px;border-radius:50%}
+body.v3 .cine__chip--rgb i{background:linear-gradient(90deg,#F43F5E,#8B5CF6,#22D3EE);box-shadow:0 0 10px rgba(139,92,246,.85)}
+body.v3 .cine__chip--warm i{background:#F5C451;box-shadow:0 0 10px rgba(245,196,81,.85)}
+
+/* 챕터 간 얇은 구분선 */
+body.v3 .cine+.cine::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:1px;z-index:3;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.18) 22%,rgba(255,255,255,.18) 78%,transparent);
+}
+
+/* ---------- 사업영역 하단 밴드 ---------- */
+body.v3 .biztail{background:var(--bg-2);padding:clamp(64px,7vw,96px) 0 clamp(56px,6vw,80px)}
+body.v3 .biztail .shopband,
+body.v3 .biztail .dlband{
+  border-radius:0;border:0;border-top:1px solid var(--line);
+  background:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;
+  padding:34px 0;margin-top:0;
+}
+body.v3 .biztail .dlband{margin-top:30px;border-bottom:1px solid var(--line)}
+body.v3 .biztail .foot-note{margin-top:18px}
+
+/* =========================================================
+   챕터 인디케이터
+   ========================================================= */
+body.v3 .chapnav{
+  position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:60;
+  display:flex;flex-direction:column;gap:18px;align-items:flex-end;
+  opacity:0;pointer-events:none;transition:opacity .45s var(--ease);
+}
+body.v3 .chapnav.is-vis{opacity:1;pointer-events:auto}
+body.v3 .chapnav::before{
+  content:"";position:absolute;inset:-28px -34px -28px -90px;z-index:-1;pointer-events:none;
+  background:linear-gradient(270deg,rgba(4,8,16,.82) 0%,rgba(4,8,16,.55) 45%,rgba(4,8,16,0) 100%);
+}
+body.v3 .chapnav__i{
+  display:flex;align-items:center;gap:10px;text-decoration:none;
+  color:rgba(255,255,255,.75);transition:color .35s;
+  text-shadow:0 1px 10px rgba(0,0,0,.95),0 0 26px rgba(0,0,0,.75);
+}
+body.v3 .chapnav__t{font-size:9.5px;font-weight:700;letter-spacing:.22em;white-space:nowrap}
+body.v3 .chapnav__b{display:block;width:14px;height:1px;background:currentColor;transition:width .4s var(--ease),background .4s}
+body.v3 .chapnav__i:hover{color:rgba(255,255,255,.85)}
+body.v3 .chapnav__i.is-on{color:var(--gold-300)}
+body.v3 .chapnav__i.is-on .chapnav__b{width:38px;box-shadow:0 0 12px rgba(245,196,81,.55)}
+@media(max-width:1180px){body.v3 .chapnav{display:none}}
+
+/* =========================================================
+   하단 섹션 — 박스 줄이고 타이포·여백 중심
+   ========================================================= */
+body.v3 .ccard{
+  background:transparent;border:0;border-top:1px solid var(--line);
+  border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;
+  transition:border-color .4s,transform .4s var(--ease);
+}
+body.v3 .ccard:hover{border-color:rgba(245,196,81,.5);transform:translateY(-3px);box-shadow:none}
+body.v3 .ccard__media{border-radius:10px;overflow:hidden}
+body.v3 .ccard:hover .ccard__media img{filter:brightness(1) contrast(1.03)}
+
+body.v3 .techline{background:transparent;border:0;border-radius:0;border-top:1px solid var(--line);gap:0}
+body.v3 .techline__item{background:transparent;border-right:1px solid var(--line-2);padding:20px 18px 20px 0}
+body.v3 .techline__item:hover{background:transparent}
+body.v3 .techline__item b{color:#EAF1FB}
+
+body.v3 .refs__col{
+  background:transparent;border:0;border-top:1px solid var(--line);
+  border-radius:0;padding:22px 0 0;box-shadow:none;
+}
+body.v3 .refs__col:hover{border-color:var(--line);box-shadow:none}
+body.v3 .refs__col h4{border-bottom:0;padding-bottom:10px}
+
+body.v3 .hist li{
+  background:transparent;border:0;border-radius:0;box-shadow:none;
+  padding:20px 0 20px 22px;border-left:1px solid var(--line);
+}
+body.v3 .hist li:hover{border-left-color:rgba(245,196,81,.55);box-shadow:none}
+body.v3 .hist li::before{background:var(--line)}
+
+/* 문의 폼 — 테두리 최소화 */
+body.v3 .field input,body.v3 .field select,body.v3 .field textarea{
+  background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.12);border-radius:10px;
+}
+body.v3 .field input:focus,body.v3 .field select:focus,body.v3 .field textarea:focus{
+  border-color:rgba(245,196,81,.55);background:rgba(255,255,255,.04);
+}
+body.v3 .cform{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:30px 0 0}
+
+/* 섹션 배경 리듬 */
+body.v3 .sec--soft{background:var(--bg-2)}
+
+/* =========================================================
+   반응형
+   ========================================================= */
+@media(max-width:1024px){
+  body.v3 .proc{grid-template-columns:1fr;gap:26px}
+  body.v3 .proc li{padding-top:18px}
+  body.v3 .nums{grid-template-columns:repeat(3,minmax(0,1fr))}
+  body.v3 .nums li{padding:18px 14px 2px 0}
+  body.v3 .nums li:nth-child(4){border-left:0;padding-left:0}
+  body.v3 .plantstrip{
+    grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:56%;
+    overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+  }
+  body.v3 .plantstrip figure{scroll-snap-align:start}
+  body.v3 .plantstrip img{height:220px}
+}
+@media(max-width:640px){
+  body.v3 .day__t,body.v3 .cine__t{font-size:clamp(27px,7.4vw,34px)}
+  body.v3 .cine__t em{font-size:.58em}
+  body.v3 .day__d,body.v3 .cine__d{font-size:13.5px;line-height:1.85}
+  body.v3 .cine__list{font-size:11.5px;line-height:1.9}
+  body.v3 .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body.v3 .nums li:nth-child(odd){border-left:0;padding-left:0}
+  body.v3 .plantstrip{grid-auto-columns:74%}
+  body.v3 .plantstrip img{height:190px}
+  body.v3 .day__hint{display:none}
+  body.v3 .cine--sports,body.v3 .cine--land{min-height:88vh;min-height:88svh}
+}
+@media(prefers-reduced-motion:reduce){
+  body.v3 .plantstrip figure:hover img{transform:none}
+}
+
+/* 인증서 스캔 — 레터박스가 밝게 보이지 않도록 */
+body.v3 .ccard__media{background:transparent;padding:10px}
+body.v3 .ccard__media img{background:transparent}
+
+/* 대표이사 인사말 — 박스 대신 인용 라인 */
+body.v3 .quote{
+  background:transparent;border:0;border-radius:0;
+  border-left:1px solid rgba(245,196,81,.5);
+  padding:8px 0 8px clamp(28px,4vw,52px);
+  box-shadow:none;
+}
+body.v3 .quote::after{display:none}
+body.v3 .quote__mark{position:static;display:block;font-size:64px;line-height:.6;margin-bottom:14px;color:rgba(245,196,81,.5)}
+body.v3 .quote p{font-size:clamp(15px,1.4vw,18px);line-height:2;color:rgba(226,236,248,.84);max-width:60ch}
+body.v3 .quote footer{margin-top:22px}
+
+/* 연혁 연도 — 라벨만 */
+body.v3 .hist__year{
+  background:none;border:0;border-radius:0;padding:0;
+  font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--gold-300);
+}
+
+/* 문의 안내문 가독성 */
+body.v3 .cform__proto{color:rgba(226,236,248,.62);font-size:12px;margin-top:14px}
+
+/* 히어로 지표 — 좁은 화면에서 캡션 한 줄 */
+@media(max-width:560px){
+  body.v3 .hide-sm{display:none}
+  body.v3 .metrics__k{font-size:10.5px;line-height:1.45}
+}
+
+@media(max-width:640px){
+  body.v3 .metrics{grid-template-columns:repeat(3,1fr);row-gap:18px;padding:18px 0 22px}
+  body.v3 .metrics li{padding:0 12px}
+  body.v3 .metrics li:nth-child(4){padding-left:0;border-left:0}
+  body.v3 .metrics__k{margin-top:7px;font-size:10.5px;line-height:1.4}
+  body.v3 .metrics__n{font-size:24px}
+}
+
+/* ---------- 장면 전환 : 부드러운 크로스페이드 + 느린 켄번즈 ---------- */
+body.v3 .cine__bg .mox__i,
+body.v3 .day__stage .mox__i{
+  transition:opacity 1.85s cubic-bezier(.4,.02,.28,1);
+}
+body.v3 .cine__bg .mox__i img,
+body.v3 .day__stage .mox__i img{
+  animation-duration:10.5s;
+  animation-timing-function:cubic-bezier(.22,.08,.26,1);
+}
+body.v3 .cine__bg .mox__i.is-on img,
+body.v3 .day__stage .mox__i.is-on img{
+  will-change:transform,opacity;
+}
+@media(prefers-reduced-motion:reduce){
+  body.v3 .cine__bg .mox__i img,
+  body.v3 .day__stage .mox__i img{animation:none}
+  body.v3 .cine__bg .mox__i{transition:opacity .4s linear}
+}

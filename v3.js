@@ -112,17 +112,31 @@
      ======================================================= */
   function countUp(el) {
     var target = parseInt(el.getAttribute('data-count'), 10) || 0;
-    if (reduce) { el.textContent = target.toLocaleString('ko-KR'); return; }
+    var finalText = target.toLocaleString('ko-KR');
+    if (reduce) { el.textContent = finalText; return; }
+    if (el.getAttribute('data-counting') === '1') return;   // 중복 시작 방지
+    el.setAttribute('data-counting', '1');
     var dur = target > 1000 ? 1900 : 1500;
     var start = null;
+    var done = false;
+    function finish() {
+      if (done) return;
+      done = true;
+      el.textContent = finalText;   // 목표 숫자로 반드시 마감
+      el.removeAttribute('data-counting');
+    }
     function step(ts) {
+      if (done) return;
       if (!start) start = ts;
       var p = Math.min((ts - start) / dur, 1);
       var eased = 1 - Math.pow(1 - p, 4);
       el.textContent = Math.round(target * eased).toLocaleString('ko-KR');
-      if (p < 1) raf(step);
+      if (p < 1) raf(step); else finish();
     }
     raf(step);
+    // rAF가 중간에 멈추거나(백그라운드 탭·과부하) 프레임이 끊겨도 최종값은 보장
+    setTimeout(finish, dur + 600);
+    setTimeout(finish, dur + 2000);
   }
   var counters = qsa('[data-count]');
   if (reduce) {
@@ -620,7 +634,7 @@
 
       if (note) {
         note.innerHTML = '<b>문의 내용이 확인되었습니다.</b>' +
-          '이 화면은 리뉴얼 시안이라 실제로 전송되지는 않습니다. ' +
+          ' 다만 홈페이지 문의 폼은 아직 접수 연결 전이라 실제로 전송되지는 않습니다. ' +
           '바로 상담이 필요하시면 <a href="tel:0316838700">031-683-8700</a> 또는 ' +
           '<a href="mailto:sklight2000@naver.com">sklight2000@naver.com</a>으로 연락 주세요.';
         note.hidden = false;
@@ -702,4 +716,45 @@
       }
     }, { threshold: 0.12 }).observe(root);
   });
+})();
+
+/* =======================================================
+   v4 — 챕터 인디케이터 (DAY → ROAD → SPORTS → LANDSCAPE)
+   ======================================================= */
+(function chapnav() {
+  var nav = document.getElementById('chapnav');
+  if (!nav) return;
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var items = links.map(function (a) {
+    return { link: a, target: document.querySelector(a.getAttribute('href')) };
+  }).filter(function (o) { return !!o.target; });
+  if (!items.length) return;
+  var hero = document.getElementById('home');
+  var ticking = false;
+
+  function update() {
+    ticking = false;
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    var vh = window.innerHeight || 800;
+    var heroH = hero ? hero.offsetHeight : 0;
+    var last = items[items.length - 1].target;
+    var lastBottom = last.getBoundingClientRect().bottom + y;
+    nav.classList.toggle('is-vis', y > heroH * 0.6 && y < lastBottom - vh * 0.25);
+
+    var active = 0;
+    items.forEach(function (o, i) {
+      if (o.target.getBoundingClientRect().top <= vh * 0.45) active = i;
+    });
+    links.forEach(function (a, i) { a.classList.toggle('is-on', i === active); });
+  }
+
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(update);
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
 })();

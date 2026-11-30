@@ -95,105 +95,48 @@ body.v3 .showcase__c{max-width:540px}
 }
 
 /* =========================================================
-   BUSINESS — 4대 비주얼 카드 (도로·교통 통합 / 스포츠 / 경관 / 실내)
-   사진 위에 글씨를 직접 얹는 방식 — 유리 박스·전면 스크림 없음
+   BUSINESS — 3대 비주얼 카드 (도로·교통 통합 / 스포츠 / 경관)
    ========================================================= */
-.vbiz.vbiz--3{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.vbiz__card--road{grid-column:1 / -1;min-height:560px;--accent:96,165,250}
+.vbiz.vbiz--3{grid-template-columns:repeat(2,minmax(0,1fr))}
+.vbiz__card--road{grid-column:1 / -1;min-height:540px;--accent:96,165,250}
 .vbiz__card--sports{--accent:245,196,81}
 .vbiz__card--land{--accent:192,132,252}
-.vbiz__card--indoor{--accent:124,215,197}
-
-/* 카드 껍데기 — 안쪽 여백은 body가 담당(사진을 카드 끝까지 채움) */
-body.v3 .vbiz__card{min-height:470px;padding:0;background:#060A13;border-color:rgba(255,255,255,.14)}
-body.v3 .vbiz__body{padding:24px 28px 26px}
-
-/* 사진 — 밝고 선명하게 (기존 어둡게 누르던 필터 해제) */
-body.v3 .vbiz__card .vbiz__bg .mox__i img{filter:saturate(1.14) brightness(1.12) contrast(1.06)}
-body.v3 .vbiz__card:hover .vbiz__bg .mox__i img{filter:saturate(1.2) brightness(1.16) contrast(1.07)}
-body.v3 .vbiz__card--road .vbiz__bg img{object-position:50% 62%}
-body.v3 .vbiz__card--sports .vbiz__bg .mox__i img{object-position:70% 50%}
-body.v3 .vbiz__card--indoor .vbiz__bg .mox__i img{object-position:40% 76%}
-body.v3 .vbiz__glow{background:radial-gradient(300px 260px at var(--mx,50%) var(--my,32%),rgba(var(--accent),.2),transparent 72%)}
-body.v3 .vbiz__card--indoor .vbiz__shade{
-  background:linear-gradient(to top,
-    rgba(6,10,19,.95) 0%,
-    rgba(6,10,19,.9) 20%,
-    rgba(6,10,19,.7) 36%,
-    rgba(6,10,19,.42) 50%,
-    rgba(6,10,19,.14) 62%,
-    rgba(6,10,19,0) 72%);
-}
-
-/* 사진 전체를 덮던 스크림 제거 → 아래에서 위로만 옅어지는 그라데이션 */
-body.v3 .vbiz__shade{
-  background:linear-gradient(to top,
-    rgba(6,10,19,.93) 0%,
-    rgba(6,10,19,.86) 14%,
-    rgba(6,10,19,.62) 30%,
-    rgba(6,10,19,.38) 44%,
-    rgba(6,10,19,.12) 56%,
-    rgba(6,10,19,0) 68%);
-}
-
-.vbiz__kicker{font-size:9.5px;font-weight:800;letter-spacing:.26em;color:rgba(255,255,255,.88);text-transform:uppercase;text-shadow:0 1px 14px rgba(0,0,0,.85)}
-
-/* 글씨 — 박스 없이 사진 위에 직접, 하단에 컴팩트하게 */
-body.v3 .vbiz__txt{
-  margin:auto 0 0;padding:0;border:0;border-radius:0;
-  background:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;
-}
-body.v3 .vbiz__card:hover .vbiz__txt{background:none;border:0;box-shadow:none}
-body.v3 .vbiz__card h3{text-shadow:0 2px 26px rgba(0,0,0,.95),0 0 4px rgba(0,0,0,.75)}
-body.v3 .vbiz__card p{color:rgba(240,245,253,.95);max-width:470px;text-shadow:0 1px 18px rgba(0,0,0,.9),0 0 3px rgba(0,0,0,.65)}
-body.v3 .vbiz__no{color:rgba(255,255,255,.94);text-shadow:0 2px 14px rgba(0,0,0,.9),0 0 3px rgba(0,0,0,.6)}
-body.v3 .vbiz__tags li{
-  background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.26);color:rgba(255,255,255,.9);
-  -webkit-backdrop-filter:none;backdrop-filter:none;text-shadow:0 1px 8px rgba(0,0,0,.6);
-}
+.vbiz__card .vbiz__bg .mox__i img{filter:saturate(1) brightness(.95) contrast(1.04)}
+.vbiz__card--road .vbiz__bg img{object-position:50% 58%}
+.vbiz__card:hover .vbiz__bg .mox__i img{filter:saturate(1.06) brightness(1.02) contrast(1.06)}
+.vbiz__kicker{font-size:9.5px;font-weight:800;letter-spacing:.26em;color:rgba(255,255,255,.62);text-transform:uppercase}
 
 /* 와이드 카드 내부 2단 구성 */
 .vbiz__body--wide{display:flex;flex-direction:column;height:100%}
-.vbiz__cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.6fr);gap:24px;align-items:end;margin-top:auto}
+.vbiz__cols{display:grid;grid-template-columns:minmax(0,1.16fr) minmax(252px,.56fr);gap:22px;align-items:end;margin-top:auto}
 .vbiz__cols .vbiz__txt{margin-top:0}
-body.v3 .vbiz__incl{
-  align-self:end;padding:0;border:0;border-radius:0;background:none;
-  -webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;
-  text-shadow:0 1px 14px rgba(0,0,0,.85);
+.vbiz__incl{
+  align-self:end;padding:18px 20px 16px;border-radius:18px;
+  border:1px solid rgba(255,255,255,.14);
+  background:linear-gradient(180deg,rgba(6,11,22,.5),rgba(6,11,22,.78));
+  -webkit-backdrop-filter:blur(14px) saturate(145%);backdrop-filter:blur(14px) saturate(145%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 18px 40px -30px rgba(0,0,0,.9);
 }
-.vbiz__incl-k{font-size:9.5px;font-weight:800;letter-spacing:.2em;color:var(--gold-300);text-transform:uppercase;text-shadow:0 1px 14px rgba(0,0,0,.9)}
+.vbiz__incl-k{font-size:9.5px;font-weight:800;letter-spacing:.2em;color:var(--gold-300);text-transform:uppercase}
 .vbiz__incl ul{margin-top:8px;display:grid}
-.vbiz__incl li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 10px;padding:6px 0;border-top:1px solid rgba(255,255,255,.24);font-size:11.5px;line-height:1.4}
-.vbiz__incl li:first-child{border-top:1px solid rgba(255,255,255,.24)}
-.vbiz__incl b{color:#fff;font-weight:700;min-width:0}
-.vbiz__incl span{color:rgba(224,232,244,.92);font-size:11px;text-align:right;line-height:1.4;max-width:58%;white-space:normal}
+.vbiz__incl li{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid rgba(255,255,255,.1);font-size:12px}
+.vbiz__incl li:first-child{border-top:1px solid rgba(255,255,255,.1)}
+.vbiz__incl b{color:#fff;font-weight:700}
+.vbiz__incl span{color:#9FB0C8;font-size:11.5px;text-align:right;line-height:1.45}
 .vbiz__card--road h3{font-size:clamp(23px,2.6vw,32px)}
-.vbiz__card--road p{max-width:540px;font-size:14px}
+.vbiz__card--road p{max-width:540px}
 
 @media(max-width:1040px){
-  body.v3 .vbiz__card--road{min-height:520px}
-  .vbiz__cols{grid-template-columns:1fr;gap:14px;align-items:stretch}
+  .vbiz__card--road{min-height:480px}
+  .vbiz__cols{grid-template-columns:1fr;gap:16px;align-items:stretch}
   .vbiz__incl{display:none}
 }
 @media(max-width:820px){
-  .vbiz.vbiz--3{grid-template-columns:1fr;gap:16px}
-  body.v3 .vbiz__card{min-height:480px}
-  body.v3 .vbiz__card--road{min-height:560px}
-  body.v3 .vbiz__body{padding:20px 20px 22px}
-  body.v3 .vbiz__card h3,body.v3 .vbiz__card--road h3{font-size:22px;line-height:1.32}
-  body.v3 .vbiz__card p,body.v3 .vbiz__card--road p{font-size:12.5px;line-height:1.6;max-width:none}
-  body.v3 .vbiz__card .vbiz__tags{margin-top:14px;gap:6px}
-  body.v3 .vbiz__card .vbiz__tags li{font-size:11px;padding:4px 9px}
-  body.v3 .vbiz__kicker{font-size:8.5px;letter-spacing:.14em}
-  body.v3 .vbiz__card .vbiz__bg .mox__i img{object-position:50% 50%}
-  body.v3 .vbiz__card.vbiz__card--road .vbiz__bg .mox__i img{object-position:62% 50%}
-  body.v3 .vbiz__card.vbiz__card--land .vbiz__bg .mox__i img{object-position:70% 50%}
-  body.v3 .vbiz__card.vbiz__card--sports .vbiz__bg .mox__i img{object-position:78% 50%}
-  body.v3 .vbiz__card.vbiz__card--indoor .vbiz__bg .mox__i img{object-position:40% 72%}
+  .vbiz.vbiz--3{grid-template-columns:1fr}
+  .vbiz__card--road{min-height:420px}
 }
 @media(max-width:520px){
-  body.v3 .vbiz__card{min-height:470px}
-  body.v3 .vbiz__card--road{min-height:555px}
+  .vbiz__card--road{min-height:380px}
 }
 
 /* =========================================================
@@ -242,6 +185,16 @@ body.v3 .vbiz__incl{
   .rgal{grid-template-columns:1fr;gap:12px}
   .rgal__item{aspect-ratio:16/11;border-radius:16px}
   .rgal__t{font-size:18px;bottom:34px}
+  /* 모바일 카드: 사진 영역을 확보하고 글은 하단 패널로 */
+  .vbiz__card{min-height:0;padding:18px}
+  .vbiz__card .vbiz__body{padding-top:168px}
+  .vbiz__card--road .vbiz__body{padding-top:140px}
+  .vbiz__card .vbiz__bg .mox__i img{object-position:50% 72%}
+  .vbiz__card .vbiz__top{position:absolute;left:18px;right:18px;top:18px}
+  .vbiz__card .vbiz__txt{margin:0;padding:15px 16px 14px;border-radius:16px}
+  .vbiz__card p{font-size:13px;line-height:1.66}
+  .vbiz__card .vbiz__tags{margin-top:13px}
+  .vbiz__card--road h3{font-size:22px}
 }
 
 /* =========================================================
@@ -249,3 +202,155 @@ body.v3 .vbiz__incl{
    ========================================================= */
 body.v3 .sec__desc{max-width:760px}
 body.v3 .biz-note{margin-top:16px}
+
+/* =========================================================
+   02 공장 현황 — 고해상도 라인 카드
+   ========================================================= */
+body.v3 .plant{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px;
+}
+body.v3 .plant__card{
+  position:relative;margin:0;overflow:hidden;border-radius:16px;
+  border:1px solid var(--line);background:var(--navy-800);aspect-ratio:16/10;
+  box-shadow:0 28px 54px -44px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.05);
+}
+body.v3 .plant__card img{
+  width:100%;height:100%;object-fit:cover;
+  filter:saturate(.96) contrast(1.05) brightness(.9);
+  transition:transform .9s var(--ease),filter .6s var(--ease);
+}
+body.v3 .plant__card:hover img{transform:scale(1.055);filter:saturate(1.04) contrast(1.06) brightness(1)}
+body.v3 .plant__card::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(6,10,19,0) 38%,rgba(6,10,19,.82) 100%);
+}
+body.v3 .plant__card figcaption{
+  position:absolute;left:0;right:0;bottom:0;z-index:2;padding:16px 16px 14px;
+  display:flex;flex-direction:column;gap:3px;
+}
+body.v3 .plant__card figcaption b{font-size:15.5px;font-weight:800;color:#fff;letter-spacing:-.01em}
+body.v3 .plant__card figcaption span{font-size:11.5px;color:#B7C6DA;letter-spacing:.01em}
+body.v3 .plant-note{margin-top:12px;font-size:12.5px;color:var(--muted);letter-spacing:.01em}
+body.v3 .plant-note b{color:#DCE6F5;font-weight:700}
+
+@media(max-width:980px){
+  body.v3 .plant{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+}
+@media(max-width:560px){
+  body.v3 .plant__card figcaption{padding:12px 12px 11px}
+  body.v3 .plant__card figcaption b{font-size:14px}
+  body.v3 .plant__card figcaption span{font-size:10.5px}
+}
+
+/* =========================================================
+   03 사업영역 — 대형 1번 카드 + 스포츠 / 경관
+   ========================================================= */
+body.v3 .biz4{display:grid;gap:18px;margin-top:40px}
+body.v3 .biz4__card{
+  position:relative;display:flex;flex-direction:column;
+  background:linear-gradient(180deg,rgba(16,26,44,.94),rgba(8,13,24,.99));
+  border:1px solid var(--line);border-radius:24px;overflow:hidden;
+  box-shadow:0 44px 84px -66px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.05);
+  transition:transform .55s var(--ease),border-color .55s var(--ease),box-shadow .55s var(--ease);
+}
+body.v3 .biz4__card:hover{
+  transform:translateY(-4px);border-color:rgba(234,179,8,.3);
+  box-shadow:0 66px 110px -74px rgba(0,0,0,.95),0 0 0 1px rgba(234,179,8,.1);
+}
+body.v3 .biz4__card--main{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr)}
+
+body.v3 .biz4__media{position:relative;overflow:hidden;min-height:280px;background:var(--navy-900)}
+body.v3 .biz4__card--main .biz4__media{min-height:500px}
+body.v3 .biz4__media .mox{position:absolute;inset:0}
+body.v3 .biz4__media .mox__i img{filter:saturate(1.02) contrast(1.05) brightness(.96)}
+body.v3 .biz4__card:hover .biz4__media .mox__i.is-on img{filter:saturate(1.06) contrast(1.06) brightness(1)}
+body.v3 .biz4__media::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(6,10,19,.34),rgba(6,10,19,0) 34%,rgba(6,10,19,.3) 100%);
+}
+body.v3 .biz4__no{
+  position:absolute;left:18px;top:16px;z-index:3;
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:34px;height:24px;padding:0 9px;border-radius:999px;
+  font-size:11.5px;font-weight:800;letter-spacing:.16em;color:var(--gold-300);
+  background:rgba(6,12,24,.58);border:1px solid rgba(245,196,81,.28);
+  backdrop-filter:var(--glass-blur);
+  text-shadow:0 1px 8px rgba(0,0,0,.6);
+}
+body.v3 .biz4__label{
+  position:absolute;right:18px;top:16px;z-index:3;
+  font-size:10px;font-weight:700;letter-spacing:.2em;color:#EAF2FF;
+  background:rgba(6,12,24,.5);border:1px solid rgba(255,255,255,.18);
+  padding:7px 11px;border-radius:999px;backdrop-filter:var(--glass-blur);
+}
+body.v3 .biz4__moods{position:absolute;left:18px;bottom:16px;z-index:4;display:flex;gap:8px;flex-wrap:wrap}
+body.v3 .biz4__mood{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:11px;font-weight:600;letter-spacing:.02em;color:#F1F6FF;
+  background:rgba(6,12,24,.62);border:1px solid rgba(255,255,255,.2);
+  padding:6px 11px;border-radius:999px;backdrop-filter:var(--glass-blur);
+}
+body.v3 .biz4__mood i{display:block;width:8px;height:8px;border-radius:50%}
+body.v3 .biz4__mood--rgb i{background:linear-gradient(90deg,#F43F5E,#8B5CF6,#22D3EE);box-shadow:0 0 10px rgba(139,92,246,.85)}
+body.v3 .biz4__mood--warm i{background:#F5C451;box-shadow:0 0 10px rgba(245,196,81,.85)}
+
+body.v3 .biz4__body{
+  display:flex;flex-direction:column;gap:15px;justify-content:center;
+  padding:38px 36px 36px;
+}
+body.v3 .biz4__duo .biz4__body{padding:26px 28px 28px;gap:12px}
+body.v3 .biz4__kicker{
+  font-size:11px;font-weight:800;letter-spacing:.22em;color:var(--gold-300);margin:0;
+}
+body.v3 .biz4__title{
+  font-size:clamp(23px,2.35vw,33px);line-height:1.3;letter-spacing:-.025em;
+  font-weight:800;color:#fff;margin:0;
+}
+body.v3 .biz4__title span{color:var(--gold-300)}
+body.v3 .biz4__title--sm{font-size:clamp(21px,1.9vw,27px)}
+body.v3 .biz4__desc{font-size:14.5px;line-height:1.8;color:var(--ink-2);margin:0}
+body.v3 .biz4__duo .biz4__desc{font-size:13.5px;line-height:1.75}
+body.v3 .biz4__tags{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 0;padding:0;list-style:none}
+body.v3 .biz4__tags li{
+  font-size:12.5px;font-weight:600;color:#DCE7F7;
+  border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.045);
+  border-radius:999px;padding:7px 13px;transition:border-color .4s,color .4s,background .4s;
+}
+body.v3 .biz4__tags li:hover{border-color:rgba(234,179,8,.45);color:#fff;background:rgba(234,179,8,.08)}
+body.v3 .biz4__incl{margin-top:4px;padding-top:16px;border-top:1px solid var(--line-2)}
+body.v3 .biz4__incl-k{font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--muted);margin:0 0 10px}
+body.v3 .biz4__incl ul{display:grid;gap:7px;margin:0;padding:0;list-style:none}
+body.v3 .biz4__incl li{display:flex;align-items:baseline;justify-content:space-between;gap:14px;font-size:13px}
+body.v3 .biz4__incl b{color:#EAF2FB;font-weight:700}
+body.v3 .biz4__incl span{color:var(--muted);font-size:12.5px;text-align:right}
+
+body.v3 .biz4__duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+body.v3 .biz4__duo .biz4__media{height:300px;min-height:0}
+
+@media(max-width:1180px){
+  body.v3 .biz4__card--main{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  body.v3 .biz4__body{padding:30px 28px 28px}
+}
+@media(max-width:1020px){
+  body.v3 .biz4__card--main{grid-template-columns:1fr}
+  body.v3 .biz4__card--main .biz4__media{min-height:0;height:340px}
+  body.v3 .biz4__duo{grid-template-columns:1fr}
+  body.v3 .biz4__duo .biz4__media{height:260px}
+}
+@media(max-width:640px){
+  body.v3 .biz4__body{padding:24px 22px 26px}
+  body.v3 .biz4__card--main .biz4__media{height:260px}
+  body.v3 .biz4__duo .biz4__media{height:220px}
+  body.v3 .biz4__label{font-size:9px;padding:6px 9px}
+  body.v3 .biz4__mood{font-size:10px;padding:5px 9px}
+}
+
+/* ---------- 사업영역 미세 조정 ---------- */
+body.v3 .h2-keep{white-space:nowrap}
+body.v3 .biz4__media--road .mox__i img{object-position:50% 54%}
+body.v3 .biz4__media--sports .mox__i img{object-position:50% 62%}
+body.v3 .biz4__media--land .mox__i img{object-position:50% 52%}
+@media(max-width:640px){
+  body.v3 .biz4__media--sports .mox__i img{object-position:50% 66%}
+  body.v3 .biz4__media--land .mox__i img{object-position:50% 52%}
+}
