@@ -660,9 +660,10 @@
       }
     }
 
-    function showNote(html) {
+    function showNote(html, isError) {
       if (!note) return;
       note.innerHTML = html;
+      note.classList.toggle('is-error', !!isError);
       note.hidden = false;
     }
 
@@ -729,7 +730,7 @@
         showNote('<b>견적 문의가 정상 접수되었습니다.</b> 담당자 확인 후 연락드리겠습니다.');
       }).catch(function () {
         setBusy(false);
-        showNote('<b>전송에 실패했습니다.</b> 잠시 후 다시 시도해 주시거나 ' + FALLBACK);
+        showNote('<b>전송에 실패했습니다.</b> 잠시 후 다시 시도해 주시거나 ' + FALLBACK, true);
       });
     });
   })();

@@ -480,3 +480,6 @@ body[data-theme="day"] .day__scrim{
       linear-gradient(90deg,rgba(243,247,252,.90) 0%,rgba(243,247,252,.62) 54%,rgba(243,247,252,.34) 84%,rgba(243,247,252,.26) 100%);
   }
 }
+body[data-theme="day"] .cform__note.is-error{background:rgba(220,38,38,.08);border-color:rgba(220,38,38,.28);color:#7F1D1D}
+body[data-theme="day"] .cform__note.is-error b{color:#991B1B}
+body[data-theme="day"] .cform__note.is-error a{color:#991B1B;border-bottom-color:rgba(153,27,27,.35)}
