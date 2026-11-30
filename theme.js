@@ -10,6 +10,7 @@
   var reduce = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
 
   var cmp = d.getElementById('hcmp');
+  var host = cmp ? cmp.parentElement : null;
   var pos = 50, tween = null;
 
   function setPos(p) {
@@ -17,7 +18,8 @@
     pos = p;
     if (!cmp) return;
     cmp.style.setProperty('--pos', p.toFixed(2) + '%');
-    var h = cmp.querySelector('.hcmp__handle');
+    if (host) host.style.setProperty('--pos', p.toFixed(2) + '%');
+    var h = d.querySelector('.hcmp__handle');
     if (h) {
       h.setAttribute('aria-valuenow', Math.round(p));
       h.setAttribute('aria-valuetext', '낮 ' + Math.round(p) + '% · 밤 ' + Math.round(100 - p) + '%');
@@ -87,7 +89,7 @@
 
   /* 비교 슬라이더 드래그 · 키보드 */
   if (cmp) {
-    var handle = cmp.querySelector('.hcmp__handle');
+    var handle = d.querySelector('.hcmp__handle');
     var dragging = false;
 
     function pct(clientX) {
@@ -97,24 +99,40 @@
     }
 
     if (handle) {
-      handle.addEventListener('pointerdown', function (e) {
-        if (e.button !== undefined && e.button !== 0) return;
-        dragging = true;
-        cmp.classList.add('is-drag');
-        try { handle.setPointerCapture(e.pointerId); } catch (err) {}
+      var onMove = function (e) {
+        if (!dragging) return;
+        setPos(pct(e.clientX));
         e.preventDefault();
-      });
-      handle.addEventListener('pointermove', function (e) {
-        if (dragging) setPos(pct(e.clientX));
-      });
+      };
       var stop = function () {
         if (!dragging) return;
         dragging = false;
         cmp.classList.remove('is-drag');
+        window.removeEventListener('pointermove', onMove);
+        window.removeEventListener('mousemove', onMouseMove);
+        window.removeEventListener('touchmove', onTouchMove);
       };
+      var onMouseMove = function (e) { if (dragging) setPos(pct(e.clientX)); };
+      var onTouchMove = function (e) {
+        if (!dragging || !e.touches || !e.touches.length) return;
+        setPos(pct(e.touches[0].clientX));
+        if (e.cancelable) e.preventDefault();
+      };
+      handle.addEventListener('pointerdown', function (e) {
+        if (e.button !== undefined && e.button > 0) return;
+        dragging = true;
+        cmp.classList.add('is-drag');
+        try { handle.setPointerCapture(e.pointerId); } catch (err) {}
+        window.addEventListener('pointermove', onMove, { passive: false });
+        window.addEventListener('mousemove', onMouseMove);
+        window.addEventListener('touchmove', onTouchMove, { passive: false });
+        e.preventDefault();
+      });
       handle.addEventListener('pointerup', stop);
       handle.addEventListener('pointercancel', stop);
       window.addEventListener('pointerup', stop);
+      window.addEventListener('pointercancel', stop);
+      window.addEventListener('blur', stop);
 
       handle.addEventListener('keydown', function (e) {
         var s = e.shiftKey ? 10 : 3;

@@ -59,7 +59,7 @@
 .hcmp__badge span{font-size:8px;font-weight:600;letter-spacing:.04em;opacity:.7}
 .hcmp__badge--day{left:16px;color:#F7DFA9}
 .hcmp__badge--night{right:16px;color:#BBD4F5}
-.hcmp__rail{position:absolute;inset:0;z-index:5;pointer-events:none}
+.hcmp__rail{position:absolute;inset:0;z-index:7;pointer-events:none}
 .hcmp__handle{
   position:absolute;top:0;bottom:0;left:var(--pos);width:60px;margin-left:-30px;
   display:flex;align-items:center;justify-content:center;

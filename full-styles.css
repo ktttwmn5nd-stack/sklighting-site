@@ -922,6 +922,10 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 /* 제목 줄바꿈: 단어 중간에서 끊기지 않게 */
 .fhead{word-break:keep-all;overflow-wrap:break-word}
 
+
+/* 제목 줄바꿈: 단어 중간에서 끊기지 않게 */
+.fhead{word-break:keep-all;overflow-wrap:break-word}
+
 /* =========================================================================
    08. 낮/밤 스위치 · 히어로 낮↔밤 비교 슬라이더 (2026-11-30 추가)
    ========================================================================= */
@@ -1000,7 +1004,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 .hcmp__badge--night{right:var(--pad);color:#BBD4F5}
 
 /* 손잡이 레일 */
-.hcmp__rail{position:absolute;inset:0;z-index:5;pointer-events:none}
+.hcmp__rail{position:absolute;inset:0;z-index:7;pointer-events:none}
 .hcmp__handle{
   position:absolute;top:0;bottom:0;left:var(--pos);width:48px;margin-left:-24px;
   display:flex;align-items:center;justify-content:center;
