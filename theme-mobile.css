@@ -149,7 +149,7 @@ body[data-theme="day"] .dmsw__b.is-on{color:#171008}
 }
 body[data-theme="day"] .dmsw__b.is-on{background:linear-gradient(120deg,#F7E3B0,#EAB308 60%,#C9902F);color:#1A1004;box-shadow:0 8px 18px -12px rgba(180,130,20,.9),inset 0 1px 0 rgba(255,255,255,.6)}
 
-body[data-theme="day"] .hero__modes{background:rgba(255,255,255,.8);border-color:rgba(15,23,42,.12)}
+body[data-theme="day"] .hero__modes{background:rgba(6,10,18,.45);border-color:rgba(255,255,255,.18)}
 body[data-theme="day"] .brand__mark,
 body[data-theme="day"] .brand--ft .brand__mark{filter:brightness(0) saturate(0) opacity(.84)}
 
