@@ -703,6 +703,8 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 .fform__note{font-size:11px;line-height:1.65;color:rgba(214,225,238,.82);border-left:2px solid var(--gold);padding:8px 12px;background:rgba(242,209,148,.08)}
 .fform__note b{color:#fff}
 .fform__note a{color:var(--gold-2);border-bottom:1px solid rgba(242,209,148,.4)}
+.cform__spin{display:inline-block;width:14px;height:14px;margin-right:8px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;vertical-align:-2px;animation:cformSpin .8s linear infinite}
+@keyframes cformSpin{to{transform:rotate(360deg)}}
 .fform__proto{font-size:10px;color:rgba(141,156,178,.6)}
 
 .fcontact__right{min-width:0}

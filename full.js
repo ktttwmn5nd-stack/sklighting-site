@@ -624,20 +624,51 @@
     d.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   })();
 
-  /* ---------------- 12. 문의 폼 (시안 UI) ---------------- */
+  /* ---------------- 12. 문의 폼 (FormSubmit AJAX 전송) ---------------- */
   (function form() {
     var f = d.getElementById('fcform');
     if (!f) return;
     var err = d.getElementById('fc-err');
     var note = d.getElementById('fc-note');
+    var btn = f.querySelector('button[type="submit"]');
+    var btnHTML = btn ? btn.innerHTML : '';
     var required = ['fc-company', 'fc-name', 'fc-phone', 'fc-message'];
+    var ENDPOINT = 'https://formsubmit.co/ajax/sklight2000@naver.com';
+    var FALLBACK = '바로 상담이 필요하시면 <a href="tel:0316838700">031-683-8700</a> 또는 ' +
+      '<a href="mailto:sklight2000@naver.com">sklight2000@naver.com</a>으로 연락 주세요.';
+    var sending = false;
 
     function clearBad() {
       qsa('.ffield.is-bad, .fcheck.is-bad', f).forEach(function (el) { el.classList.remove('is-bad'); });
     }
 
+    function val(id) {
+      var el = d.getElementById(id);
+      return el ? String(el.value || '').trim() : '';
+    }
+
+    function setBusy(on) {
+      sending = on;
+      if (!btn) return;
+      btn.disabled = on;
+      if (on) {
+        btn.setAttribute('aria-busy', 'true');
+        btn.innerHTML = '<span class="cform__spin" aria-hidden="true"></span>전송 중…';
+      } else {
+        btn.removeAttribute('aria-busy');
+        btn.innerHTML = btnHTML;
+      }
+    }
+
+    function showNote(html) {
+      if (!note) return;
+      note.innerHTML = html;
+      note.hidden = false;
+    }
+
     f.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (sending) return;
       clearBad();
       if (err) err.hidden = true;
       if (note) note.hidden = true;
@@ -663,13 +694,43 @@
         firstBad.focus({ preventScroll: false });
         return;
       }
-      if (note) {
-        note.innerHTML = '<b>문의 내용이 확인되었습니다.</b> 이 화면은 리뉴얼 시안이라 실제로 전송되지는 않습니다. ' +
-          '바로 상담이 필요하시면 <a href="tel:0316838700">031-683-8700</a> 또는 ' +
-          '<a href="mailto:sklight2000@naver.com">sklight2000@naver.com</a>으로 연락 주세요.';
-        note.hidden = false;
-      }
-      f.reset();
+      var payload = {
+        _subject: '[홈페이지] 견적 문의가 접수되었습니다',
+        _template: 'table',
+        _captcha: 'false',
+        _honey: val('fc-honey'),
+        company: val('fc-company'),
+        name: val('fc-name'),
+        phone: val('fc-phone'),
+        email: val('fc-email'),
+        scope: val('fc-scope'),
+        qty: val('fc-qty'),
+        message: val('fc-message'),
+        privacy_agree: (d.getElementById('fc-agree') || {}).checked ? '동의' : '',
+        page_url: window.location.href
+      };
+      if (payload.email) payload._replyto = payload.email;
+
+      setBusy(true);
+      fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (data) {
+          if (!res.ok || String(data.success) !== 'true') {
+            throw new Error((data && data.message) || ('HTTP ' + res.status));
+          }
+          return data;
+        });
+      }).then(function () {
+        setBusy(false);
+        f.reset();
+        showNote('<b>견적 문의가 정상 접수되었습니다.</b> 담당자 확인 후 연락드리겠습니다.');
+      }).catch(function () {
+        setBusy(false);
+        showNote('<b>전송에 실패했습니다.</b> 잠시 후 다시 시도해 주시거나 ' + FALLBACK);
+      });
     });
   })();
 

@@ -19,7 +19,7 @@
 <link rel="preload" href="assets/fonts/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Pretendard-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/facility/factory-panorama.jpg">
-<link rel="stylesheet" href="full-styles.css?v=12">
+<link rel="stylesheet" href="full-styles.css?v=13">
 <link rel="stylesheet" href="theme-day.css?v=3">
 <script type="application/ld+json">
 {
@@ -665,7 +665,12 @@
       <h2 class="fhead rev" style="--i:1">견적·상담 문의</h2>
       <p class="fdesc rev" style="--i:2">현장 조건과 규모, 납기 일정을 알려주시면 설계·견적 담당자가 확인 후 연락드립니다.</p>
 
-      <form class="fform rev" style="--i:3" id="fcform" novalidate>
+      <form class="fform rev" style="--i:3" id="fcform" method="POST" action="https://formsubmit.co/sklight2000@naver.com" novalidate>
+        <input type="hidden" name="_subject" value="[홈페이지] 견적 문의가 접수되었습니다">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="https://www.sklighting.com/full.html#contact">
+        <input type="hidden" name="_honey" id="fc-honey" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="fform__row">
           <label class="ffield"><span>회사명 <i>*</i></span><input type="text" id="fc-company" name="company" required autocomplete="organization" placeholder="(주)회사명"></label>
           <label class="ffield"><span>담당자 <i>*</i></span><input type="text" id="fc-name" name="name" required autocomplete="name" placeholder="홍길동"></label>
@@ -686,13 +691,12 @@
           </label>
         </div>
         <label class="ffield"><span>문의 내용 <i>*</i></span><textarea id="fc-message" name="message" rows="3" required placeholder="설치 장소, 수량·규격, 납기 일정을 적어주시면 더 정확히 안내드립니다."></textarea></label>
-        <label class="fcheck"><input type="checkbox" id="fc-agree" required><span>개인정보 수집·이용에 동의합니다. (문의 응대 목적, 보유기간 1년)</span></label>
+        <label class="fcheck"><input type="checkbox" id="fc-agree" name="privacy_agree" required><span>개인정보 수집·이용에 동의합니다. (문의 응대 목적, 보유기간 1년)</span></label>
         <p class="fform__err" id="fc-err" role="alert" hidden></p>
         <button class="fbtn fbtn--gold fbtn--block" type="submit">문의 접수하기
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
         </button>
-        <p class="fform__note" id="fc-note" hidden></p>
-        <p class="fform__proto">※ 시안(프로토타입) 화면입니다. 실제 접수는 전화 또는 이메일로 부탁드립니다.</p>
+        <p class="fform__note" id="fc-note" role="status" hidden></p>
       </form>
     </div>
 
@@ -787,7 +791,7 @@
   </div>
 </div>
 
-<script src="full.js?v=4"></script>
+<script src="full.js?v=5"></script>
 <script src="theme.js?v=3" defer></script>
 </body>
 </html>
