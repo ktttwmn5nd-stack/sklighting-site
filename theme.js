@@ -159,7 +159,12 @@
       var hint = function () {
         if (hinted) return;
         hinted = true;
-        var from = pos, seq = [[from + 7, 520], [from - 7, 700], [from, 560]];
+        var from = pos;
+        /* 지금 테마의 글자색을 바꾸지 않는 범위에서만 살짝 움직인다 */
+        var day = body.getAttribute('data-theme') === 'day';
+        var seq = day
+          ? [[Math.min(97, from + 8), 520], [from, 620]]
+          : [[Math.max(3, from - 8), 520], [from, 620]];
         var i = 0;
         function run() {
           if (i >= seq.length) return;
