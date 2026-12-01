@@ -6,24 +6,30 @@
 <meta name="robots" content="noindex,nofollow">
 <title>렌더링 확인용 임시 페이지</title>
 <style>
-  html,body{margin:0;background:#dfe4ec;font:12px/1.3 -apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif}
-  .row{padding:12px}
-  .box{background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.15);margin:0 0 14px}
-  .cap{padding:5px 9px;font-weight:700;color:#28374f}
+  html,body{margin:0;background:#dfe4ec;font:11px/1.25 -apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif}
+  .row{padding:8px 10px;display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}
+  .box{background:#fff;box-shadow:0 8px 24px rgba(0,0,0,.15)}
+  .cap{padding:4px 8px;font-weight:700;color:#28374f}
   .scale{position:relative;overflow:hidden}
   iframe{border:0;display:block;background:#fff;transform-origin:0 0}
-  #mwrap{width:293px;height:633px}
-  #mf{transform:scale(.75)}
-  #pwrap{width:1037px;height:648px}
-  #pf{transform:scale(.72)}
+  .mw{width:220px;height:475px}
+  .mw iframe{transform:scale(.563)}
+  .pw{width:1037px;height:648px}
+  .pw iframe{transform:scale(.72)}
 </style>
 </head>
 <body>
 <div class="row">
-  <div class="box"><div class="cap">MOBILE 390×844 (75%) — index.html</div>
-    <div class="scale" id="mwrap"><iframe id="mf" src="/index.html" width="390" height="844" scrolling="no"></iframe></div></div>
-  <div class="box"><div class="cap">PC 1440×900 (72%) — full.html</div>
-    <div class="scale" id="pwrap"><iframe id="pf" src="/full.html" width="1440" height="900" scrolling="no"></iframe></div></div>
+  <div class="box"><div class="cap">M 390×844 · 첫 화면</div>
+    <div class="scale mw"><iframe src="/index.html" width="390" height="844" scrolling="no"></iframe></div></div>
+  <div class="box"><div class="cap">M 390×844 · 인증</div>
+    <div class="scale mw"><iframe src="/index.html#cert" width="390" height="844" scrolling="no"></iframe></div></div>
+  <div class="box"><div class="cap">PC 1440×900 · 인증</div>
+    <div class="scale pw"><iframe src="/full.html#cert" width="1440" height="900" scrolling="no"></iframe></div></div>
+</div>
+<div class="row">
+  <div class="box"><div class="cap">PC 1440×900 · 첫 화면</div>
+    <div class="scale pw"><iframe src="/full.html" width="1440" height="900" scrolling="no"></iframe></div></div>
 </div>
 </body>
 </html>
