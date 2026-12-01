@@ -652,7 +652,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 .fabout__facts li:first-child{padding-left:0;border-left:0}
 .fabout__facts b{display:block;font-size:13px;font-weight:800;color:#fff;letter-spacing:-.02em}
 .fabout__facts b small{font-size:10px;font-weight:600;color:var(--gold-2);margin-left:3px}
-.fabout__facts span{display:block;margin-top:3px;font-size:10px;letter-spacing:.06em;color:rgba(160,175,196,0.95)}
+.fabout__facts span{display:block;margin-top:3px;font-size:10px;letter-spacing:.06em;color:rgba(180,194,214,1)}
 
 .fhist{border-top:1px solid var(--line);padding-top:14px}
 .fhist__head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
