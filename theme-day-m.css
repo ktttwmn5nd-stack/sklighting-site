@@ -629,3 +629,20 @@ body[data-theme="day"] .is-hero-night .hero__scroll i::after{background:#F2D194}
 body[data-theme="day"] .is-hero-night .hero__scroll:hover{color:#fff}
 body[data-theme="day"] .is-hero-night .hcmp__badge{background:rgba(16,26,46,.42);border-color:rgba(255,255,255,.24);color:#F7DFA9}
 body[data-theme="day"] .is-hero-night .hcmp__badge--night{color:#BBD4F5}
+
+/* =========================================================================
+   2026-12-01 2차 보완 — 낮 모드에서 비교 슬라이더를 밤 쪽으로 밀었을 때
+   (.is-hero-night) 히어로 본문·인증 칩 안의 <strong>·<b> 강조 글자까지
+   어두운 색이 남지 않도록 밝은 톤으로 고정한다.
+   (.hero__card·.metrics 같은 흰 유리 카드 위 글자는 대상이 아니다)
+   ========================================================================= */
+body[data-theme="day"] .hero.is-hero-night .hero__copy strong,
+body[data-theme="day"] .hero.is-hero-night .hero__sub strong,
+body[data-theme="day"] .hero.is-hero-night .hero__chips strong,
+body[data-theme="day"] .hero.is-hero-night .hero__chips b,
+body[data-theme="day"] .hero.is-hero-night .hero__chips li b{
+  color:#FFFFFF;
+  border-bottom-color:rgba(242,209,148,.68);
+  text-shadow:0 1px 2px rgba(2,6,16,.92),0 2px 16px rgba(2,6,16,.82);
+}
+body[data-theme="day"] .hero.is-hero-night .hero__chips li{color:#DCE6F6}
