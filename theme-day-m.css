@@ -595,3 +595,37 @@ body[data-theme="day"] .hero__scroll{color:rgba(15,23,42,.55)}
 body[data-theme="day"] .hero__scroll i{background:linear-gradient(180deg,rgba(15,23,42,.45),transparent)}
 body[data-theme="day"] .hero__scroll i::after{background:#B7862F}
 body[data-theme="day"] .hero__scroll:hover{color:#0B1524}
+
+/* =========================================================================
+   2026-12-01 낮 모드 가독성 — 히어로 비교 슬라이더로 밤 사진이 드러나도
+   제목·본문·인증 칩·스크롤 표시가 항상 읽히도록 (theme.js가 .is-hero-night 토글)
+   ========================================================================= */
+body[data-theme="day"] .hero__title,
+body[data-theme="day"] .hero__sub,
+body[data-theme="day"] .hero__sub strong,
+body[data-theme="day"] .hero__chips,
+body[data-theme="day"] .hero__chips b,
+body[data-theme="day"] .eyebrow--light,
+body[data-theme="day"] .hero__scroll{transition:color .45s ease,text-shadow .45s ease,border-color .45s ease}
+
+body[data-theme="day"] .is-hero-night .hcmp__scrim{
+  background:
+    linear-gradient(180deg,rgba(6,11,24,.50) 0%,rgba(6,11,24,.16) 26%,rgba(6,11,24,.22) 58%,rgba(6,11,24,.58) 96%),
+    linear-gradient(90deg,rgba(6,11,24,.44) 0%,rgba(6,11,24,.18) 58%,rgba(6,11,24,.30) 100%);
+}
+body[data-theme="day"] .is-hero-night .hcmp__edge{background:linear-gradient(180deg,rgba(6,11,24,.42),rgba(6,11,24,0))}
+body[data-theme="day"] .is-hero-night .hero__title{color:#F6F9FF;text-shadow:0 12px 32px rgba(2,6,16,.75)}
+body[data-theme="day"] .is-hero-night .hero__hl{text-shadow:0 0 46px rgba(234,179,8,.34)}
+body[data-theme="day"] .is-hero-night .hero__sub{color:#DCE6F6;text-shadow:0 2px 14px rgba(2,6,16,.82)}
+body[data-theme="day"] .is-hero-night .hero__sub strong{color:#fff;border-bottom-color:rgba(242,209,148,.62)}
+body[data-theme="day"] .is-hero-night .hero__chips{color:#CBD8EC;border-top-color:rgba(255,255,255,.2);text-shadow:0 1px 10px rgba(2,6,16,.82)}
+body[data-theme="day"] .is-hero-night .hero__chips li::before{background:#F2D194;box-shadow:0 0 8px rgba(242,209,148,.7)}
+body[data-theme="day"] .is-hero-night .hero__chips b{color:#fff}
+body[data-theme="day"] .is-hero-night .eyebrow--light{color:#F2D194;text-shadow:0 1px 12px rgba(2,6,16,.75)}
+body[data-theme="day"] .is-hero-night .eyebrow--light::before{background:linear-gradient(90deg,#F2D194,transparent)}
+body[data-theme="day"] .is-hero-night .hero__scroll{color:rgba(255,255,255,.66)}
+body[data-theme="day"] .is-hero-night .hero__scroll i{background:linear-gradient(180deg,rgba(255,255,255,.55),transparent)}
+body[data-theme="day"] .is-hero-night .hero__scroll i::after{background:#F2D194}
+body[data-theme="day"] .is-hero-night .hero__scroll:hover{color:#fff}
+body[data-theme="day"] .is-hero-night .hcmp__badge{background:rgba(16,26,46,.42);border-color:rgba(255,255,255,.24);color:#F7DFA9}
+body[data-theme="day"] .is-hero-night .hcmp__badge--night{color:#BBD4F5}

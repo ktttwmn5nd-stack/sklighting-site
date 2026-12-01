@@ -1188,3 +1188,34 @@ body[data-theme="day"] .fft .fbrand__mk{filter:brightness(0) saturate(0) opacity
   .dmsw__b span{display:none}
   .dmsw__b{padding:0 10px}
 }
+
+/* =========================================================================
+   2026-12-01 낮 모드 가독성 — 히어로 비교 슬라이더로 밤 사진이 드러나도
+   PC 히어로 제목·본문·인증 칩이 항상 읽히도록 (theme.js가 .is-hero-night 토글)
+   ========================================================================= */
+body[data-theme="day"] .fhero__title,
+body[data-theme="day"] .fhero__sub,
+body[data-theme="day"] .fhero__sub strong,
+body[data-theme="day"] .fhero__chips,
+body[data-theme="day"] .fhero__chips b,
+body[data-theme="day"] .feyebrow,
+body[data-theme="day"] .fhero__scroll{transition:color .45s ease,text-shadow .45s ease,border-color .45s ease}
+
+body[data-theme="day"] .is-hero-night .hcmp__scrim{
+  background:
+    linear-gradient(90deg,rgba(6,11,24,.46) 0%,rgba(6,11,24,.20) 40%,rgba(6,11,24,.10) 66%,rgba(6,11,24,.30) 100%),
+    linear-gradient(180deg,rgba(6,11,24,.44) 0%,rgba(6,11,24,.10) 22%,rgba(6,11,24,.20) 62%,rgba(6,11,24,.54) 96%);
+}
+body[data-theme="day"] .is-hero-night .hcmp__edge{background:linear-gradient(180deg,rgba(6,11,24,.40),rgba(6,11,24,0))}
+body[data-theme="day"] .is-hero-night .fhero__title{color:#F6F9FF;text-shadow:0 16px 44px rgba(2,6,16,.72)}
+body[data-theme="day"] .is-hero-night .fhero__title em{background:linear-gradient(100deg,#FCEFC8,#F2D194 55%,#D9AF63);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+body[data-theme="day"] .is-hero-night .fhero__sub{color:#DCE6F6;text-shadow:0 2px 16px rgba(2,6,16,.8)}
+body[data-theme="day"] .is-hero-night .fhero__sub strong{color:#fff;border-bottom-color:rgba(242,209,148,.62)}
+body[data-theme="day"] .is-hero-night .fhero__chips{color:#CBD8EC;text-shadow:0 1px 10px rgba(2,6,16,.8)}
+body[data-theme="day"] .is-hero-night .fhero__chips li:not(:last-child)::after{background:rgba(255,255,255,.26)}
+body[data-theme="day"] .is-hero-night .fhero__chips b{color:#fff}
+body[data-theme="day"] .is-hero-night .feyebrow{color:#F2D194;text-shadow:0 1px 12px rgba(2,6,16,.7)}
+body[data-theme="day"] .is-hero-night .fhero__scroll{color:rgba(255,255,255,.66)}
+body[data-theme="day"] .is-hero-night .hcmp__hint{background:rgba(16,26,46,.5);border-color:rgba(255,255,255,.24);color:rgba(255,255,255,.82)}
+body[data-theme="day"] .is-hero-night .hcmp__badge{background:rgba(16,26,46,.42);border-color:rgba(255,255,255,.24);color:#F7DFA9}
+body[data-theme="day"] .is-hero-night .hcmp__badge--night{color:#BBD4F5}

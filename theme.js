@@ -18,7 +18,12 @@
     pos = p;
     if (!cmp) return;
     cmp.style.setProperty('--pos', p.toFixed(2) + '%');
-    if (host) host.style.setProperty('--pos', p.toFixed(2) + '%');
+    if (host) {
+      host.style.setProperty('--pos', p.toFixed(2) + '%');
+      /* 낮 모드에서 슬라이더를 밤 쪽으로 밀어 어두운 사진이 절반 이상 드러나면
+         히어로 글자를 밝은 색으로 바꿔 항상 읽히게 한다. */
+      if (host.classList) host.classList.toggle('is-hero-night', p < 62);
+    }
     var h = d.querySelector('.hcmp__handle');
     if (h) {
       h.setAttribute('aria-valuenow', Math.round(p));
@@ -75,7 +80,11 @@
   var saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) { saved = null; }
   paint(saved === 'day' ? 'day' : 'night');
-  setPos(cmp && cmp.getAttribute('data-pos') ? parseFloat(cmp.getAttribute('data-pos')) : 50);
+  /* 첫 화면은 지금 테마에 맞춰 낮 85% · 밤 15%에서 시작한다(낮 모드에서 어두운 사진이
+     글자 위로 절반 넘게 올라오지 않도록). */
+  var startDay = (body.getAttribute('data-theme') || html.getAttribute('data-theme')) === 'day';
+  var dp = cmp && cmp.getAttribute('data-pos') ? parseFloat(cmp.getAttribute('data-pos')) : 50;
+  setPos(startDay ? 85 : (isNaN(dp) ? 50 : dp));
 
   /* 낮/밤 전환 버튼 */
   d.addEventListener('click', function (e) {
@@ -149,7 +158,7 @@
       var hint = function () {
         if (hinted) return;
         hinted = true;
-        var t0 = 0, from = 50, seq = [[58, 520], [42, 700], [50, 560]];
+        var from = pos, seq = [[from + 7, 520], [from - 7, 700], [from, 560]];
         var i = 0;
         function run() {
           if (i >= seq.length) return;
