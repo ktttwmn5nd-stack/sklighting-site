@@ -1,0 +1,144 @@
+/* =========================================================================
+   (주)세광산업조명 — 상단 헤더(로고·메뉴) 글씨 확대
+   2026-12-01 · styles.css·테마 파일 뒤에 마지막으로 로드됨
+   - 브랜드 아이콘 + "세광산업조명" + 영문 서브, 상단 메뉴 링크를 키워
+     한눈에 들어오게 하고 1280·1440px 폭에서 한 줄로 떨어지게 여백을 맞춘다.
+   - 색(낮/밤)은 각 테마 파일이 담당하므로 여기서는 크기·간격만 다룬다.
+   - index.html(body.v2)는 v2-styles.css 의 헤더 규칙보다 우선해야 하므로
+     선택자에 body.v2 를 붙이고, 푸터의 .brand--ft / .fbrand--ft 에 번지지 않게
+     모든 선택자를 .hd / .fhd 로 한정한다.
+   ========================================================================= */
+
+/* ---------------------------------------------------------------
+   01. PC 헤더 (index.html) — 1041px 이상
+   --------------------------------------------------------------- */
+@media (min-width:1041px){
+  /* 메뉴가 커진 만큼 헤더 안쪽 폭을 넓게 쓴다(본문 1240 컨테이너와 별개) */
+  body.v2 .hd .hd__inner{
+    max-width:1600px;
+    padding-inline:clamp(14px,1.4vw,40px);
+    gap:clamp(12px,1.5vw,30px);
+  }
+
+  body.v2 .hd .brand{gap:12px}
+  body.v2 .hd .brand__mark{width:38px}
+  body.v2 .hd.is-stuck .brand__mark{width:33px}
+  body.v2 .hd .brand__txt strong{font-size:19.5px;font-weight:800;letter-spacing:-0.04em}
+  body.v2 .hd .brand__txt span{font-size:9.4px;font-weight:600;letter-spacing:.1em;margin-top:4px}
+
+  body.v2 .hd .nav{gap:4px}
+  body.v2 .hd .nav a{font-size:16.6px;font-weight:600;padding:11px 13px}
+  body.v2 .hd .nav a::after{left:13px;right:13px;bottom:7px}
+  body.v2 .hd .nav a.nav__shop{font-size:15px;padding:9px 15px 9px 13px;gap:8px;margin-left:12px}
+  body.v2 .hd .nav__shop-ic svg{width:16px;height:16px}
+  body.v2 .hd .nav__shop-ext svg{width:12px;height:12px}
+
+  body.v2 .hd .hd__tel{font-size:15.5px;gap:8px}
+  body.v2 .hd .hd__tel svg{width:18px;height:18px}
+  body.v2 .hd .hd__act{gap:13px}
+  body.v2 .hd .hd__act .btn--sm{height:44px;padding:0 20px;font-size:15px}
+
+  /* 낮/밤 토글 — 글씨를 조금 키우되 폭은 그대로 */
+  body.v2 .hd .dmsw__b{font-size:9.2px;padding:0 9px;letter-spacing:.1em}
+}
+
+/* 1440px 미만 — 폭에 맞춰 한 단계 조인다(1280px에서 한 줄 유지) */
+@media (min-width:1041px) and (max-width:1439px){
+  body.v2 .hd .brand__mark{width:35px}
+  body.v2 .hd.is-stuck .brand__mark{width:31px}
+  body.v2 .hd .brand__txt strong{font-size:18.5px}
+  body.v2 .hd .brand__txt span{font-size:8.6px;letter-spacing:.04em}
+  body.v2 .hd .nav a{font-size:15.8px;padding:11px 7px}
+  body.v2 .hd .nav a::after{left:7px;right:7px}
+  body.v2 .hd .nav a.nav__shop{font-size:14.8px;padding:9px 13px 9px 11px;margin-left:11px}
+  body.v2 .hd .hd__tel{font-size:14.6px}
+  body.v2 .hd .hd__tel svg{width:17px;height:17px}
+  body.v2 .hd .hd__act{gap:10px}
+  body.v2 .hd .hd__act .btn--sm{height:42px;padding:0 17px;font-size:14.6px}
+}
+
+/* 1280px 미만(1041~1279) — 전화번호는 접고 메뉴 글씨 크기는 유지 */
+@media (min-width:1041px) and (max-width:1279px){
+  body.v2 .hd .hd__tel{display:none}
+  body.v2 .hd .brand__txt strong{font-size:18px}
+  body.v2 .hd .nav a{font-size:15.4px;padding:11px 6px}
+  body.v2 .hd .nav a::after{left:6px;right:6px}
+}
+
+/* ---------------------------------------------------------------
+   02. 모바일 헤더 (index.html) — 1040px 이하
+   --------------------------------------------------------------- */
+@media (max-width:1040px){
+  body.v2 .hd .brand{gap:10px}
+  body.v2 .hd .brand__mark{width:36px}
+  body.v2 .hd.is-stuck .brand__mark{width:32px}
+  body.v2 .hd .brand__txt strong{font-size:18.5px;font-weight:800;letter-spacing:-0.04em}
+  body.v2 .hd .brand__txt span{font-size:8.6px;letter-spacing:.08em;margin-top:3px}
+
+  /* 햄버거 드로어 메뉴 */
+  body.v2 .hd .nav.is-open{padding:16px 18px 26px}
+  body.v2 .hd .nav.is-open a{font-size:19px;font-weight:700;padding:16px 14px;border-radius:12px}
+  body.v2 .hd .nav.is-open a.nav__shop{font-size:18px;padding:17px 14px;margin-top:12px}
+  body.v2 .hd .nav.is-open .nav__shop-ic svg{width:19px;height:19px}
+}
+
+@media (max-width:560px){
+  body.v2 .hd .brand__mark{width:34px}
+  body.v2 .hd .brand__txt strong{font-size:17.5px}
+}
+
+@media (max-width:430px){
+  /* 영문 서브는 숨기되 한글 이름은 최대한 크게 */
+  body.v2 .hd .hd__inner{padding-inline:20px}
+  body.v2 .hd .brand__txt strong{font-size:17.5px}
+  body.v2 .hd .brand__mark{width:34px}
+  body.v2 .hd .nav.is-open a{font-size:18.5px;padding:15px 13px}
+}
+
+/* ---------------------------------------------------------------
+   03. PC 헤더 (full.html) — 1025px 이상
+   --------------------------------------------------------------- */
+@media (min-width:1025px){
+  body.full .fhd .fhd__in{
+    max-width:1680px;
+    gap:clamp(14px,2vw,40px);
+    padding-inline:clamp(18px,2.6vw,48px);
+    padding-right:calc(clamp(18px,2.6vw,48px) + 20px);
+  }
+  body.full .fhd .fbrand{gap:13px}
+  body.full .fhd .fbrand__mk{width:42px;height:42px}
+  body.full .fhd .fbrand__tx strong{font-size:19px;letter-spacing:-0.03em}
+  body.full .fhd .fbrand__tx span{font-size:9.2px;letter-spacing:.11em;margin-top:3px}
+
+  body.full .fhd .fnav{gap:clamp(13px,1.5vw,26px)}
+  body.full .fhd .fnav a{font-size:16.5px;font-weight:600}
+  body.full .fhd .fnav__shop{font-size:15px !important;padding:9px 15px !important;gap:8px;margin-left:6px}
+  body.full .fhd .fnav__shop svg{width:15px;height:15px}
+
+  body.full .fhd .fhd__tel{font-size:14.6px;gap:9px}
+  body.full .fhd .fhd__tel svg{width:17px;height:17px}
+  body.full .fhd .fhd__act{gap:clamp(10px,1.1vw,17px);margin-left:clamp(4px,.7vw,14px)}
+  body.full .fhd .fhd__act .fbtn{font-size:14.6px;padding:0 22px;height:42px}
+}
+
+@media (min-width:1025px) and (max-width:1359px){
+  body.full .fhd .fbrand__mk{width:38px;height:38px}
+  body.full .fhd .fbrand__tx strong{font-size:18px}
+  body.full .fhd .fbrand__tx span{font-size:8.6px;letter-spacing:.08em}
+  body.full .fhd .fnav{gap:13px}
+  body.full .fhd .fnav a{font-size:15.6px}
+  body.full .fhd .fnav__shop{font-size:14.4px !important;padding:8px 13px !important}
+  body.full .fhd .fhd__tel{font-size:13.8px}
+  body.full .fhd .fhd__act .fbtn{font-size:14px;padding:0 18px}
+}
+
+/* ---------------------------------------------------------------
+   04. full.html 드로어 메뉴 (1024px 이하 · 태블릿)
+   --------------------------------------------------------------- */
+@media (max-width:1024px){
+  body.full .fhd .fbrand__mk{width:38px;height:38px}
+  body.full .fhd .fbrand__tx strong{font-size:18px}
+  body.full .fhd .fbrand__tx span{font-size:8.6px;letter-spacing:.1em}
+  body.full .fhd .fnav a{padding:15px 0;font-size:17.5px;font-weight:600}
+  body.full .fhd .fnav__shop{font-size:16.5px !important;padding:14px 14px !important}
+}
