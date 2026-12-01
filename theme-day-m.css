@@ -525,10 +525,10 @@ body[data-theme="day"].v3 .day__stage .mox__i img{filter:saturate(1) contrast(1.
    ========================================================================= */
 body[data-theme="day"] .hcmp__scrim{
   background:
-    linear-gradient(90deg,rgba(248,251,255,.28) 0%,rgba(248,251,255,.13) 30%,rgba(248,251,255,.02) 56%,rgba(248,251,255,0) 76%),
+    linear-gradient(90deg,rgba(248,251,255,.22) 0%,rgba(248,251,255,.10) 30%,rgba(248,251,255,.01) 56%,rgba(248,251,255,0) 76%),
     linear-gradient(180deg,rgba(248,251,255,.18) 0%,rgba(248,251,255,0) 16%,rgba(248,251,255,0) 54%,rgba(248,251,255,.24) 94%);
 }
-body[data-theme="day"] .hcmp__edge{background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0))}
+body[data-theme="day"] .hcmp__edge{background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,0))}
 body[data-theme="day"] .hero__scrim{
   background:
     linear-gradient(180deg,rgba(248,251,255,.16) 0%,rgba(248,251,255,0) 20%,rgba(248,251,255,0) 54%,rgba(248,251,255,.26) 96%),

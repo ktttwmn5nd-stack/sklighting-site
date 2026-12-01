@@ -1083,10 +1083,10 @@ body[data-theme="day"] .hcmp__layer--night::after{
 }
 body[data-theme="day"] .hcmp__scrim{
   background:
-    linear-gradient(90deg,rgba(248,251,255,.30) 0%,rgba(248,251,255,.15) 28%,rgba(248,251,255,.02) 52%,rgba(248,251,255,0) 72%),
+    linear-gradient(90deg,rgba(248,251,255,.24) 0%,rgba(248,251,255,.12) 28%,rgba(248,251,255,.01) 52%,rgba(248,251,255,0) 72%),
     linear-gradient(180deg,rgba(248,251,255,.20) 0%,rgba(248,251,255,0) 16%,rgba(248,251,255,0) 58%,rgba(248,251,255,.22) 92%);
 }
-body[data-theme="day"] .hcmp__edge{background:linear-gradient(180deg,rgba(255,255,255,.36),rgba(255,255,255,0))}
+body[data-theme="day"] .hcmp__edge{background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,0))}
 /* 낮에는 사진 위 흰 입자·빛줄기를 줄여 선명하게 */
 body[data-theme="day"] .fhero__grain{opacity:.14}
 body[data-theme="day"] .fhero__glow{opacity:.28}
