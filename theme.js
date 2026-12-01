@@ -20,9 +20,10 @@
     cmp.style.setProperty('--pos', p.toFixed(2) + '%');
     if (host) {
       host.style.setProperty('--pos', p.toFixed(2) + '%');
-      /* 낮 모드에서 슬라이더를 밤 쪽으로 밀어 어두운 사진이 절반 이상 드러나면
-         히어로 글자를 밝은 색으로 바꿔 항상 읽히게 한다. */
-      if (host.classList) host.classList.toggle('is-hero-night', p < 62);
+      /* 낮 모드에서 슬라이더를 밤 쪽으로 밀어 어두운 사진이 드러나면
+         히어로 글자를 밝은 색 + 어두운 스크림으로 바꿔 항상 읽히게 한다.
+         (낮 기본 위치 85%에서만 낮 글자색 유지) */
+      if (host.classList) host.classList.toggle('is-hero-night', p < 84);
     }
     var h = d.querySelector('.hcmp__handle');
     if (h) {
