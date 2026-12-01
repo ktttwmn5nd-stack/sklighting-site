@@ -158,3 +158,115 @@
   body.full .fhd .fnav a{padding:15px 0;font-size:17.5px;font-weight:600}
   body.full .fhd .fnav__shop{font-size:16.5px !important;padding:14px 14px !important}
 }
+
+/* ---------------------------------------------------------------
+   05. 상단 로고 2안 — 한 줄 대형 로고형 (index.html · body.v2) [2026-12-01 확정]
+   '주식회사 세광산업조명'을 한 줄로 크게, 영문 SEKWANG INDUSTRIAL LIGHTING 만
+   아주 작게 아래에. 모바일 390/375/360 폭에서 낮/밤 토글·햄버거와 겹치지 않게
+   폭별로 한 단계씩 조인다. (앞 절의 크기 규칙을 이 절이 덮어쓴다)
+   --------------------------------------------------------------- */
+body.v2 .hd .brand{gap:12px}
+body.v2 .hd .brand__mark{width:40px}
+body.v2 .hd.is-stuck .brand__mark{width:34px}
+body.v2 .hd .brand__txt{line-height:1.05}
+body.v2 .hd .brand__pre{display:none}
+body.v2 .hd .brand__txt strong{
+  font-size:24.5px;font-weight:800;letter-spacing:-0.06em;line-height:1.05;white-space:nowrap;
+}
+body.v2 .hd .brand__txt span{
+  font-size:8.8px;font-weight:600;letter-spacing:.18em;margin-top:4px;
+}
+body.v2 .hd.is-stuck .brand__txt strong{font-size:21.5px}
+
+/* 메뉴 한 줄 확보 */
+body.v2 .hd .hd__inner{max-width:1700px;padding-inline:clamp(16px,1.4vw,40px);gap:clamp(10px,1.1vw,22px)}
+body.v2 .hd .nav{gap:0px}
+body.v2 .hd .nav a{font-size:16.2px;padding:11px 9px}
+body.v2 .hd .nav a::after{left:9px;right:9px;bottom:7px}
+body.v2 .hd .nav a.nav__shop{font-size:14.4px;padding:9px 13px 9px 11px;margin-left:10px}
+body.v2 .hd .nav__shop-ic svg{width:15.5px;height:15.5px}
+body.v2 .hd .hd__act{gap:11px}
+body.v2 .hd .hd__tel{font-size:15px;gap:7px}
+body.v2 .hd .hd__tel svg{width:17px;height:17px}
+body.v2 .hd .hd__act .btn--sm{height:42px;padding:0 18px;font-size:14.6px}
+body.v2 .hd .dmsw__b{font-size:9px;padding:0 8px;letter-spacing:.08em}
+
+@media (min-width:1041px) and (max-width:1439px){
+  body.v2 .hd .brand__mark{width:36px}
+  body.v2 .hd .brand__txt strong{font-size:22.4px}
+  body.v2 .hd .brand__txt span{font-size:8.2px}
+  body.v2 .hd .nav a{font-size:15.4px;padding:11px 6px}
+  body.v2 .hd .nav a::after{left:6px;right:6px}
+  body.v2 .hd .nav a.nav__shop{font-size:13.6px;padding:8px 11px 8px 10px;margin-left:6px}
+  body.v2 .hd .hd__tel{display:none}
+  body.v2 .hd .hd__act .btn--sm{height:40px;padding:0 14px;font-size:14px}
+}
+/* 1280~1439 노트북 폭에서는 예전처럼 전화번호를 그대로 보여 준다(폭 여유 100px 이상) */
+@media (min-width:1280px) and (max-width:1439px){
+  body.v2 .hd .hd__tel{display:inline-flex}
+}
+@media (max-width:1040px){
+  body.v2 .hd .brand{gap:9px}
+  body.v2 .hd .brand__mark{width:34px}
+  body.v2 .hd.is-stuck .brand__mark{width:30px}
+  body.v2 .hd .brand__txt strong{font-size:20px;letter-spacing:-0.055em}
+  body.v2 .hd.is-stuck .brand__txt strong{font-size:18px}
+  body.v2 .hd .brand__txt span{font-size:7.4px;letter-spacing:.14em;margin-top:3px}
+  body.v2 .hd .hd__act{margin-left:auto;gap:8px}
+}
+@media (max-width:560px){
+  body.v2 .hd .brand__txt span{display:none}
+  body.v2 .hd .brand__mark{width:30px}
+  body.v2 .hd .brand__txt strong{font-size:19.4px}
+}
+@media (max-width:399px){
+  body.v2 .hd .hd__inner{padding-inline:14px;gap:8px}
+  body.v2 .hd .brand{gap:6px}
+  body.v2 .hd .brand__mark{width:22px}
+  body.v2 .hd.is-stuck .brand__mark{width:20px}
+  body.v2 .hd .brand__txt strong{font-size:18.6px;letter-spacing:-0.07em}
+  body.v2 .hd.is-stuck .brand__txt strong{font-size:18px}
+}
+/* 폭이 좁은 폰(389px 이하)은 심볼을 잠시 내리고 사명을 꽉 채운다 */
+@media (max-width:389px){
+  body.v2 .hd .brand{gap:0px}
+  body.v2 .hd .brand__mark{display:none}
+  body.v2 .hd .brand__txt strong{font-size:18.2px;letter-spacing:-0.07em}
+}
+@media (max-width:360px){
+  body.v2 .hd .brand__txt strong{font-size:17.6px}
+}
+
+/* ---------------------------------------------------------------
+   06. 상단 로고 2안 — 같은 사양을 full.html(body.full · .fhd)에 맞춘 것
+   full.html 은 1024px 미만에서 index.html 로 넘기므로 PC 폭만 다룬다.
+   --------------------------------------------------------------- */
+@media (min-width:1025px){
+  body.full .fhd .fbrand{gap:12px}
+  body.full .fhd .fbrand__mk{width:40px;height:40px}
+  body.full .fhd .fbrand__tx{line-height:1.05}
+  body.full .fhd .fbrand__tx strong{
+    font-size:24.5px;font-weight:800;letter-spacing:-0.06em;line-height:1.05;white-space:nowrap;
+  }
+  body.full .fhd .fbrand__tx span{font-size:8.8px;font-weight:600;letter-spacing:.18em;margin-top:4px}
+  body.full .fhd .fhd__in{gap:clamp(10px,1.4vw,30px)}
+  body.full .fhd .fnav{gap:clamp(10px,1.2vw,24px)}
+  body.full .fhd .fnav a{font-size:16.2px}
+  body.full .fhd .fnav__shop{font-size:14.6px !important;padding:9px 13px !important;margin-left:10px}
+  body.full .fhd .fhd__tel{font-size:15px}
+  body.full .fhd .fhd__act{gap:11px}
+  body.full .fhd .fhd__act .fbtn{font-size:14.6px;padding:0 18px;height:42px}
+}
+@media (min-width:1025px) and (max-width:1439px){
+  body.full .fhd .fbrand__mk{width:36px;height:36px}
+  body.full .fhd .fbrand__tx strong{font-size:22.4px}
+  body.full .fhd .fbrand__tx span{font-size:8.2px}
+  body.full .fhd .fnav{gap:11px}
+  body.full .fhd .fnav a{font-size:15.4px}
+  body.full .fhd .fnav__shop{font-size:13.8px !important;padding:8px 11px !important;margin-left:6px}
+  body.full .fhd .fhd__tel{display:none}
+  body.full .fhd .fhd__act .fbtn{font-size:14px;padding:0 14px;height:40px}
+}
+@media (min-width:1280px) and (max-width:1439px){
+  body.full .fhd .fhd__tel{display:inline-flex}
+}
