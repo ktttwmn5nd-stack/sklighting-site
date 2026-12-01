@@ -323,11 +323,12 @@ body[data-theme="day"].v3 .field input,body[data-theme="day"].v3 .field select,b
 body[data-theme="day"].v3 .field input:focus,body[data-theme="day"].v3 .field select:focus,body[data-theme="day"].v3 .field textarea:focus{border-color:rgba(245,196,81,.55);background:rgba(15,23,42,0.02)}
 body[data-theme="day"].v3 .cform{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0}
 body[data-theme="day"].v3 .sec--soft{background:var(--bg-2)}
-@media(max-width:1024px){
+@media(min-width:641px) and (max-width:1024px){
 body[data-theme="day"].v3 .nums li:nth-child(4){border-left:0}
 }
 @media(max-width:640px){
 body[data-theme="day"].v3 .nums li:nth-child(odd){border-left:0}
+body[data-theme="day"].v3 .nums li:nth-child(even){border-left:1px solid var(--line-2)}
 }
 body[data-theme="day"].v3 .ccard__media{background:transparent}
 body[data-theme="day"].v3 .ccard__media img{background:transparent}
