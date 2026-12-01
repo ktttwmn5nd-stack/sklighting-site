@@ -38,21 +38,21 @@
 .hcmp__layer--day{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
 .hcmp__layer--night::after{
   content:"";position:absolute;inset:0;
-  background:linear-gradient(160deg,rgba(28,52,96,.32),rgba(10,18,34,.22) 46%,rgba(6,10,20,.4));
+  background:linear-gradient(160deg,rgba(28,52,96,.32),rgba(10,18,34,.22) 46%,rgba(15,21,38,.26));
   mix-blend-mode:multiply;
 }
 .hcmp__scrim{position:absolute;inset:0;z-index:2;pointer-events:none;transition:background .6s var(--ease);
   background:
-    linear-gradient(180deg,rgba(4,6,12,.58) 0%,rgba(4,6,12,.10) 26%,rgba(4,6,12,.22) 58%,rgba(4,6,12,.80) 96%),
-    linear-gradient(90deg,rgba(4,6,12,.55),rgba(4,6,12,.10) 70%,rgba(4,6,12,.25));
+    linear-gradient(180deg,rgba(12,15,26,.38) 0%,rgba(12,15,26,.07) 26%,rgba(12,15,26,.14) 58%,rgba(12,15,26,.52) 96%),
+    linear-gradient(90deg,rgba(12,15,26,.36),rgba(12,15,26,.07) 70%,rgba(12,15,26,.16));
 }
 .hcmp__edge{position:absolute;left:0;right:0;top:0;height:calc(var(--hd-h) + 30px);z-index:2;pointer-events:none;
-  background:linear-gradient(180deg,rgba(4,6,12,.6),rgba(4,6,12,0));transition:background .6s var(--ease)}
+  background:linear-gradient(180deg,rgba(12,15,26,.39),rgba(12,15,26,.00));transition:background .6s var(--ease)}
 .hcmp__badge{
   position:absolute;top:calc(var(--hd-h) + 10px);z-index:4;
   display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;
   font-size:8.5px;font-weight:800;letter-spacing:.2em;color:#fff;line-height:1;
-  background:rgba(6,10,18,.45);border:1px solid rgba(255,255,255,.22);
+  background:rgba(15,21,35,.29);border:1px solid rgba(255,255,255,.22);
   -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
 }
 .hcmp__badge i{width:5px;height:5px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
@@ -73,7 +73,7 @@
 .hcmp__knob{
   position:relative;display:flex;align-items:center;justify-content:center;gap:1px;
   width:48px;height:48px;border-radius:50%;
-  background:rgba(8,12,20,.5);border:1px solid rgba(255,255,255,.6);
+  background:rgba(18,24,38,.33);border:1px solid rgba(255,255,255,.6);
   -webkit-backdrop-filter:blur(10px) saturate(150%);backdrop-filter:blur(10px) saturate(150%);
   box-shadow:0 14px 30px -14px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.35);
   transition:transform .3s var(--ease),background .3s,border-color .3s;
@@ -82,7 +82,7 @@
 .hcmp.is-drag .hcmp__knob{transform:scale(.95);background:rgba(217,175,98,.34)}
 
 /* 히어로 안 DAY/NIGHT 퀵 버튼 */
-.hero__modes{display:flex;gap:12px;align-items:center;padding:6px 13px;border-radius:999px;background:rgba(6,10,18,.4);border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);width:max-content}
+.hero__modes{display:flex;gap:12px;align-items:center;padding:6px 13px;border-radius:999px;background:rgba(15,21,35,.26);border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);width:max-content}
 .hero__mode{display:flex;align-items:center;gap:7px;font-size:9.5px;font-weight:800;letter-spacing:.12em;color:rgba(255,255,255,.5);padding:4px 0;transition:color .3s}
 .hero__mode i{display:block;width:16px;height:1px;background:rgba(255,255,255,.3);transition:width .4s,background .4s}
 .hero__mode.is-on{color:var(--gold-300)}
@@ -163,3 +163,12 @@ body[data-theme="day"] .metrics li:nth-child(odd){border-left-color:rgba(255,255
 body[data-theme="day"] .metrics__n{color:#fff}
 body[data-theme="day"] .metrics__n small{color:#F5C451}
 body[data-theme="day"] .metrics__k{color:#95A6C0}
+
+/* =========================================================================
+   모바일 히어로 낮/밤 비교 손잡이 — CTA 버튼과 겹치지 않게 정리
+   (손잡이는 상단 여백으로 올리고, 세로 구분선은 CTA 위에서 끊는다)
+   ========================================================================= */
+@media(max-width:760px){
+  .hcmp__handle{align-items:flex-start;padding-top:calc(var(--hd-h) + 16px)}
+  .hcmp__handle::before{bottom:auto;height:44%;min-height:170px}
+}

@@ -587,43 +587,6 @@
     d.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   })();
 
-  /* ---------------- 11. 기업 홍보영상 ---------------- */
-  (function video() {
-    var modal = d.getElementById('fvideoModal');
-    var frame = d.getElementById('fvideoFrame');
-    if (!modal || !frame) return;
-    var closeBtn = modal.querySelector('.fmodal__close');
-    var lastFocus = null;
-
-    function open(id) {
-      if (!id) return;
-      lastFocus = d.activeElement;
-      frame.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) +
-        '?autoplay=1&rel=0&modestbranding=1" title="세광산업조명 기업 홍보영상" ' +
-        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
-      modal.classList.add('is-on');
-      modal.setAttribute('aria-hidden', 'false');
-      d.body.style.overflow = 'hidden';
-      modalOpen = true;
-      if (closeBtn) closeBtn.focus();
-    }
-    function close() {
-      if (!modal.classList.contains('is-on')) return;
-      frame.innerHTML = '';
-      modal.classList.remove('is-on');
-      modal.setAttribute('aria-hidden', 'true');
-      d.body.style.overflow = '';
-      modalOpen = false;
-      if (lastFocus && lastFocus.focus) lastFocus.focus();
-    }
-    qsa('[data-video]').forEach(function (b) {
-      b.addEventListener('click', function () { open(b.getAttribute('data-video')); });
-    });
-    if (closeBtn) closeBtn.addEventListener('click', close);
-    modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
-    d.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-  })();
-
   /* ---------------- 12. 문의 폼 (FormSubmit AJAX 전송) ---------------- */
   (function form() {
     var f = d.getElementById('fcform');

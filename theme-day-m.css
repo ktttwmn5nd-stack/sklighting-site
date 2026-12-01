@@ -483,3 +483,37 @@ body[data-theme="day"] .day__scrim{
 body[data-theme="day"] .cform__note.is-error{background:rgba(220,38,38,.08);border-color:rgba(220,38,38,.28);color:#7F1D1D}
 body[data-theme="day"] .cform__note.is-error b{color:#991B1B}
 body[data-theme="day"] .cform__note.is-error a{color:#991B1B;border-bottom-color:rgba(153,27,27,.35)}
+
+/* =========================================================================
+   낮 모드 고정 — 나이트 밝기 보정(2026-12-01) 이전 값 유지
+   사진 위 스크림·채도 필터는 나이트 전용 보정이므로 낮 모드에서는 원복한다
+   ========================================================================= */
+body[data-theme="day"] .hero__scrim{
+  background:
+    linear-gradient(102deg,rgba(4,8,18,.78) 0%,rgba(4,8,18,.70) 34%,rgba(4,8,18,.34) 64%,rgba(4,8,18,.45) 100%),
+    linear-gradient(180deg,rgba(4,8,18,.56) 0%,rgba(4,8,18,0) 26%,rgba(4,8,18,.24) 60%,rgba(6,10,19,.80) 100%);
+}
+body[data-theme="day"] .hero__foot{background:linear-gradient(180deg,rgba(6,10,19,0) 0%,rgba(6,10,19,.66) 100%)}
+body[data-theme="day"] .showcase__frame img{filter:saturate(.9) contrast(1.06) brightness(.84)}
+body[data-theme="day"] .showcase__frame::after{
+  background:linear-gradient(180deg,rgba(6,10,19,.14) 0%,rgba(6,10,19,0) 30%,rgba(6,10,19,.60) 72%,rgba(6,10,19,.78) 100%);
+}
+body[data-theme="day"] .facil img,body[data-theme="day"] .procline img{filter:brightness(.84) saturate(.7) contrast(1.05)}
+body[data-theme="day"] .facil figure:hover img,body[data-theme="day"] .procline figure:hover img{filter:brightness(.9) saturate(.78)}
+body[data-theme="day"] .facil figure::before,body[data-theme="day"] .procline figure::before{
+  background:linear-gradient(180deg,rgba(6,10,19,.21),rgba(6,10,19,.35) 72%,rgba(6,10,19,.50));
+}
+body[data-theme="day"] .facil figcaption,body[data-theme="day"] .procline figcaption{background:linear-gradient(180deg,transparent,rgba(4,8,16,.70))}
+body[data-theme="day"] .gal__item img{filter:brightness(.88) saturate(.95)}
+body[data-theme="day"] .gal__item::after{background:linear-gradient(180deg,transparent 38%,rgba(4,8,16,.66))}
+
+/* 낮 모드 고정 (2/2) — 나이트 밝기 보정 이전 값 유지: 낮 전용 규칙이 따로 없는 사진 레이어 */
+body[data-theme="day"] .hero__slide img{width:100%;height:100%;object-fit:cover;
+  filter:saturate(.78) contrast(1.06) brightness(.72);
+  transform:scale(1.04);
+}
+body[data-theme="day"].v3 .hero__slide img{filter:saturate(.82) contrast(1.06) brightness(.74)}
+body[data-theme="day"] .fshot__media::after{background:linear-gradient(180deg,rgba(5,9,17,.14) 0%,rgba(5,9,17,.05) 42%,rgba(5,9,17,.50) 100%)}
+body[data-theme="day"] .fshot__media .mox__i img{filter:saturate(.92) contrast(1.06) brightness(.88)}
+body[data-theme="day"] .rgal__item::after{background:linear-gradient(180deg,rgba(4,8,16,.05) 28%,rgba(4,8,16,.34) 62%,rgba(4,8,16,.70) 100%)}
+body[data-theme="day"].v3 .day__stage .mox__i img{filter:saturate(1) contrast(1.05) brightness(.92)}

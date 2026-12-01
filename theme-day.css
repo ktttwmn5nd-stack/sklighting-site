@@ -286,3 +286,26 @@ body[data-theme="day"] .dmsw__b.is-on{
   background:linear-gradient(120deg,#F3D79A,#DDB36A 58%,#C0913F);
   color:#1A1004;box-shadow:0 10px 22px -14px rgba(160,116,59,.8),inset 0 1px 0 rgba(255,255,255,.55);
 }
+
+/* =========================================================================
+   낮 모드 고정 — 나이트 밝기 보정(2026-12-01) 이전 값 유지
+   사진 위 스크림·채도 필터는 나이트 전용 보정이므로 낮 모드에서는 원복한다
+   ========================================================================= */
+body[data-theme="day"] .fslide img{filter:saturate(.92) contrast(1.06) brightness(.86)}
+body[data-theme="day"] .fslide__shade{
+  background:
+    linear-gradient(90deg,rgba(4,6,12,.78) 0%,rgba(4,6,12,.63) 30%,rgba(4,6,12,.20) 62%,rgba(4,6,12,.45) 100%),
+    linear-gradient(180deg,rgba(4,6,12,.72) 0%,rgba(4,6,12,.16) 30%,rgba(4,6,12,.45) 72%,rgba(4,6,12,.78) 100%);
+}
+body[data-theme="day"] .fcase__item img{filter:saturate(.95) contrast(1.05) brightness(.87)}
+body[data-theme="day"] .fcase__shade{
+  background:
+    linear-gradient(90deg,rgba(4,6,12,.76) 0%,rgba(4,6,12,.45) 34%,rgba(4,6,12,.08) 66%,rgba(4,6,12,.52) 100%),
+    linear-gradient(180deg,rgba(4,6,12,.67) 0%,rgba(4,6,12,.08) 32%,rgba(4,6,12,.45) 78%,rgba(4,6,12,.78) 100%);
+}
+body[data-theme="day"] .fcase__th img{filter:brightness(.80) saturate(.86)}
+body[data-theme="day"] .fcase__th.is-on img{filter:brightness(.92) saturate(.95)}
+body[data-theme="day"] .fcase__th span{background:linear-gradient(180deg,transparent,rgba(4,6,12,.92))}
+body[data-theme="day"] .fmfg__media img{filter:saturate(.96) contrast(1.05) brightness(.90)}
+body[data-theme="day"] .fmfg__tag{background:rgba(5,8,14,.5)}
+body[data-theme="day"] .fmfg__cap{background:linear-gradient(180deg,transparent,rgba(4,6,12,.55) 42%,rgba(4,6,12,.92))}

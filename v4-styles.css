@@ -27,14 +27,14 @@ body.v3 .day__stage{
   min-height:100vh;min-height:100svh;overflow:hidden;background:var(--navy-950);
 }
 body.v3 .day__stage .mox__i img{
-  filter:saturate(1) contrast(1.05) brightness(.92);
+  filter:saturate(1) contrast(1.05) brightness(1.02);
 }
 body.v3 .day__stage .mox{position:absolute;inset:0}
 body.v3 .day__scrim{
   position:absolute;inset:0;pointer-events:none;
   background:
-    linear-gradient(180deg,rgba(4,8,16,.62) 0%,rgba(4,8,16,.10) 34%,rgba(4,8,16,.50) 74%,rgba(4,8,16,.76) 100%),
-    linear-gradient(90deg,rgba(4,8,16,.69) 0%,rgba(4,8,16,.34) 44%,rgba(4,8,16,0) 74%);
+    linear-gradient(180deg,rgba(12,18,32,.40) 0%,rgba(12,18,32,.07) 34%,rgba(12,18,32,.33) 74%,rgba(12,18,32,.49) 100%),
+    linear-gradient(90deg,rgba(12,18,32,.45) 0%,rgba(12,18,32,.22) 44%,rgba(12,18,32,.00) 74%);
 }
 body.v3 .day__inner{
   position:relative;z-index:2;width:100%;min-width:0;
@@ -101,14 +101,14 @@ body.v3 .nums span{font-size:11.5px;color:var(--muted);letter-spacing:.04em}
 /* ---------- 공장 필름스트립 (풀블리드) ---------- */
 body.v3 .plantstrip{
   display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;
-  margin-top:clamp(40px,4.5vw,60px);width:100%;background:#05090F;
+  margin-top:clamp(40px,4.5vw,60px);width:100%;background:#162035;
 }
 body.v3 .plantstrip figure{
-  margin:0;position:relative;overflow:hidden;background:#05090F;
+  margin:0;position:relative;overflow:hidden;background:#162035;
 }
 body.v3 .plantstrip img{
   display:block;width:100%;height:clamp(200px,20vw,300px);object-fit:cover;
-  filter:saturate(.9) contrast(1.05) brightness(.82);transition:transform .9s var(--ease),filter .6s;
+  filter:saturate(.9) contrast(1.05) brightness(0.94);transition:transform .9s var(--ease),filter .6s;
 }
 body.v3 .plantstrip figure:hover img{transform:scale(1.04);filter:saturate(1.02) contrast(1.06) brightness(.98)}
 body.v3 .plantstrip figcaption{
@@ -135,8 +135,8 @@ body.v3 .cine__bg .mox__i img{filter:saturate(1.04) contrast(1.04) brightness(.9
 body.v3 .cine__scrim{
   position:absolute;inset:0;pointer-events:none;
   background:
-    linear-gradient(180deg,rgba(4,8,16,.50) 0%,rgba(4,8,16,.04) 30%,rgba(4,8,16,.44) 70%,rgba(4,8,16,.77) 100%),
-    linear-gradient(90deg,rgba(4,8,16,.70) 0%,rgba(4,8,16,.40) 40%,rgba(4,8,16,.04) 72%);
+    linear-gradient(180deg,rgba(12,18,32,.33) 0%,rgba(12,18,32,.03) 30%,rgba(12,18,32,.29) 70%,rgba(12,18,32,.50) 100%),
+    linear-gradient(90deg,rgba(12,18,32,.45) 0%,rgba(12,18,32,.26) 40%,rgba(12,18,32,.03) 72%);
 }
 body.v3 .cine__inner{
   position:relative;z-index:2;width:100%;min-width:0;
@@ -178,7 +178,7 @@ body.v3 .cine__mood{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0}
 body.v3 .cine__chip{
   display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:600;
   color:#F1F6FF;letter-spacing:.04em;padding:6px 12px;border-radius:999px;
-  background:rgba(6,12,24,.40);border:1px solid rgba(255,255,255,.18);backdrop-filter:var(--glass-blur);
+  background:rgba(15,24,44,.26);border:1px solid rgba(255,255,255,.18);backdrop-filter:var(--glass-blur);
 }
 body.v3 .cine__chip i{display:block;width:8px;height:8px;border-radius:50%}
 body.v3 .cine__chip--rgb i{background:linear-gradient(90deg,#F43F5E,#8B5CF6,#22D3EE);box-shadow:0 0 10px rgba(139,92,246,.85)}
@@ -212,7 +212,7 @@ body.v3 .chapnav{
 body.v3 .chapnav.is-vis{opacity:1;pointer-events:auto}
 body.v3 .chapnav::before{
   content:"";position:absolute;inset:-28px -34px -28px -90px;z-index:-1;pointer-events:none;
-  background:linear-gradient(270deg,rgba(4,8,16,.66) 0%,rgba(4,8,16,.44) 45%,rgba(4,8,16,0) 100%);
+  background:linear-gradient(270deg,rgba(12,18,32,.43) 0%,rgba(12,18,32,.29) 45%,rgba(12,18,32,.00) 100%);
 }
 body.v3 .chapnav__i{
   display:flex;align-items:center;gap:10px;text-decoration:none;
