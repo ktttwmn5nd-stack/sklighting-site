@@ -517,3 +517,80 @@ body[data-theme="day"] .fshot__media::after{background:linear-gradient(180deg,rg
 body[data-theme="day"] .fshot__media .mox__i img{filter:saturate(.92) contrast(1.06) brightness(.88)}
 body[data-theme="day"] .rgal__item::after{background:linear-gradient(180deg,rgba(4,8,16,.05) 28%,rgba(4,8,16,.34) 62%,rgba(4,8,16,.70) 100%)}
 body[data-theme="day"].v3 .day__stage .mox__i img{filter:saturate(1) contrast(1.05) brightness(.92)}
+
+/* =========================================================================
+   2026-12-01 낮 첫 화면 — 안개 걷어내고 맑고 환하게
+   사진 전체를 덮던 흰/검은 스크림을 없애고 사진을 그대로 보여준다.
+   글자가 놓이는 자리(왼쪽·아래)만 최소한으로 눌러 가독성을 지킨다.
+   ========================================================================= */
+body[data-theme="day"] .hcmp__scrim{
+  background:
+    linear-gradient(90deg,rgba(248,251,255,.28) 0%,rgba(248,251,255,.13) 30%,rgba(248,251,255,.02) 56%,rgba(248,251,255,0) 76%),
+    linear-gradient(180deg,rgba(248,251,255,.18) 0%,rgba(248,251,255,0) 16%,rgba(248,251,255,0) 54%,rgba(248,251,255,.24) 94%);
+}
+body[data-theme="day"] .hcmp__edge{background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,0))}
+body[data-theme="day"] .hero__scrim{
+  background:
+    linear-gradient(180deg,rgba(248,251,255,.16) 0%,rgba(248,251,255,0) 20%,rgba(248,251,255,0) 54%,rgba(248,251,255,.26) 96%),
+    linear-gradient(90deg,rgba(248,251,255,.28) 0%,rgba(248,251,255,.10) 44%,rgba(248,251,255,0) 70%);
+}
+/* 사진 자체를 어둡게 누르던 필터 해제 — 낮 사진은 밝고 선명하게 */
+body[data-theme="day"] .hero__slide img{filter:saturate(1) contrast(1.02) brightness(1.02)}
+body[data-theme="day"].v3 .hero__slide img{filter:saturate(1.02) contrast(1.02) brightness(1.03)}
+body[data-theme="day"] .hero__fx{opacity:.12}
+body[data-theme="day"] .hero__glow{opacity:.12}
+body[data-theme="day"] .hero__grain{opacity:.12}
+
+/* 히어로 글자 — 맑은 낮 배경 위에서 읽히도록 진한 네이비 */
+body[data-theme="day"] .hero__title{color:#0B1524;text-shadow:0 10px 28px rgba(255,255,255,.55)}
+body[data-theme="day"] .hero__hl{
+  background:linear-gradient(100deg,#9A6A22 0%,#B8813A 46%,#8A5F1F 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;
+}
+body[data-theme="day"] .hero__hl::after{background:linear-gradient(90deg,rgba(169,118,43,.9),rgba(169,118,43,.06))}
+body[data-theme="day"] .hero__sub{color:#243248;text-shadow:0 1px 10px rgba(255,255,255,.5)}
+body[data-theme="day"] .hero__sub strong{color:#0B1524;border-bottom-color:rgba(169,118,43,.55)}
+body[data-theme="day"] .hero__chips{color:#1E2B42;border-top-color:rgba(15,23,42,.16);text-shadow:0 1px 6px rgba(255,255,255,.55)}
+body[data-theme="day"] .hero__chips li::before{background:#B7862F;box-shadow:0 0 8px rgba(169,118,43,.55)}
+body[data-theme="day"] .hero__chips b{color:#8A5F1F}
+body[data-theme="day"] .eyebrow--light{color:#8A5F1F}
+body[data-theme="day"] .eyebrow--light::before{background:linear-gradient(90deg,#8A5F1F,transparent)}
+
+/* 우측 공장 카드 — 밝은 유리 카드로 */
+body[data-theme="day"] .hero__card{
+  border-color:rgba(15,23,42,.12);
+  background:linear-gradient(160deg,rgba(255,255,255,.94),rgba(255,255,255,.8));
+  box-shadow:inset 0 1px 0 #fff,0 30px 60px -40px rgba(15,23,42,.55);
+  -webkit-backdrop-filter:blur(16px) saturate(130%);backdrop-filter:blur(16px) saturate(130%);
+}
+body[data-theme="day"] .hero__card-k{color:#8A5F1F}
+body[data-theme="day"] .hero__card-n{color:#0B1524}
+body[data-theme="day"] .hero__card-n small{color:#8A5F1F}
+body[data-theme="day"] .hero__card-meta{border-top-color:rgba(15,23,42,.12)}
+body[data-theme="day"] .hero__card-meta li{border-bottom-color:rgba(15,23,42,.07);color:#475569}
+body[data-theme="day"] .hero__card-meta span{color:#64748B}
+body[data-theme="day"] .hero__card-meta b{color:#0B1524}
+body[data-theme="day"] .hero__card-foot{color:#64748B}
+body[data-theme="day"] .hero__card-foot svg{stroke:#B7862F}
+
+/* 낮/밤 전환 알약 */
+body[data-theme="day"] .hero__modes{background:rgba(255,255,255,.8);border-color:rgba(15,23,42,.14)}
+body[data-theme="day"] .hero__mode{color:rgba(15,23,42,.55)}
+body[data-theme="day"] .hero__mode i{background:rgba(15,23,42,.28)}
+body[data-theme="day"] .hero__mode.is-on{color:#8A5F1F}
+body[data-theme="day"] .hero__mode.is-on i{background:#B7862F}
+
+/* 하단 지표 바 — 흰 유리 바 + 진한 숫자 */
+body[data-theme="day"] .hero__foot{
+  border-top-color:rgba(15,23,42,.12);
+  background:linear-gradient(180deg,rgba(248,251,254,.42) 0%,rgba(248,251,254,.94) 100%);
+}
+body[data-theme="day"] .metrics li{border-left-color:rgba(15,23,42,.1)}
+body[data-theme="day"] .metrics li:nth-child(odd){border-left-color:rgba(15,23,42,.1)}
+body[data-theme="day"] .metrics__n{color:#0B1524}
+body[data-theme="day"] .metrics__n small{color:#8A5F1F}
+body[data-theme="day"] .metrics__k{color:#5C6B84}
+body[data-theme="day"] .hero__scroll{color:rgba(15,23,42,.55)}
+body[data-theme="day"] .hero__scroll i{background:linear-gradient(180deg,rgba(15,23,42,.45),transparent)}
+body[data-theme="day"] .hero__scroll i::after{background:#B7862F}
+body[data-theme="day"] .hero__scroll:hover{color:#0B1524}
