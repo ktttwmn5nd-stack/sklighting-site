@@ -554,9 +554,9 @@
     var btn = f.querySelector('button[type="submit"]');
     var btnHTML = btn ? btn.innerHTML : '';
     var required = ['f-company', 'f-name', 'f-phone', 'f-message'];
-    var ENDPOINT = 'https://formsubmit.co/ajax/sklight2000@naver.com';
+    var ENDPOINT = 'https://formsubmit.co/ajax/sklighting@sklighting.com';
     var FALLBACK = '바로 상담이 필요하시면 <a href="tel:0316838700">031-683-8700</a> 또는 ' +
-      '<a href="mailto:sklight2000@naver.com">sklight2000@naver.com</a>으로 연락 주세요.';
+      '<a href="mailto:sklighting@sklighting.com">sklighting@sklighting.com</a>으로 연락 주세요.';
     var sending = false;
 
     function clearBad() {

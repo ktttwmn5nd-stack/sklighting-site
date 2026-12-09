@@ -622,7 +622,7 @@
         note.innerHTML = '<b>문의 내용이 확인되었습니다.</b>' +
           '이 화면은 리뉴얼 시안이라 실제로 전송되지는 않습니다. ' +
           '바로 상담이 필요하시면 <a href="tel:0316838700">031-683-8700</a> 또는 ' +
-          '<a href="mailto:sklight2000@naver.com">sklight2000@naver.com</a>으로 연락 주세요.';
+          '<a href="mailto:sklighting@sklighting.com">sklighting@sklighting.com</a>으로 연락 주세요.';
         note.hidden = false;
         note.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
       }
